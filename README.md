@@ -2,7 +2,11 @@
 
 By Valeria Gogunska for CS 416.
 
+Data used for this project: https://datacatalog.worldbank.org/search/dataset/0037589/world-banks-multidimensional-poverty-measure
+
 Below are the essay answers for further clarity on the project. 
+
+
 Messaging. What is the message you are trying to communicate with the narrative visualization?
 While we often think of poverty as a lack in monetary terms, I wanted to use this narrative visualization to show a more complete picture of poverty and all the different multi-faceted ways that it presents itself in society, both by types of dimensions, regions, and how evaluating a country simply based on their poverty ranking in comparison to other countries is not an accurate representation. I wanted to show how very commonly, countries may seem less impoverished than others on the outside, but their struggles may just be different and to a different extent. Overall, I wanted to tackle the understanding of poetry from a couple different lenses, and display that it isn’t a very simple idea to define. 
 Narrative Structure. 
