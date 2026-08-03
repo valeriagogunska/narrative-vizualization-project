@@ -1,19 +1,40 @@
 body{
-
     font-family: Arial, sans-serif;
-
-    margin:40px;
-
+    margin:15px;
 }
 
 svg{
-
     border:1px solid lightgray;
-
 }
 
 button{
-
     margin:10px;
+}
 
+#visualization {
+    width: 1500px;
+    margin: auto;
+    text-align: center;
+}
+
+#next-button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.tooltip {
+    position:absolute;
+    background:white;
+    border:1px solid black;
+    padding:10px;
+    font-size:12px;
+    line-height:1.5;
+    pointer-events:none;
+    z-index:1000;
+}
+
+circle {
+    cursor:pointer;
 }

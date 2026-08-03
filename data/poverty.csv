@@ -1,0 +1,1026 @@
+region,country code,economy,year,survey name,survey coverage,welfare type,monetary (%),educational attainment (%),educational enrollment (%),electricity (%),sanitation (%),drinking water (%),MPI (%)
+SSA,AGO,Angola,2018,IDREA,N,CONS,39.3%,29.7%,27.4%,52.6%,53.6%,32.1%,51.5%
+ECA,ALB,Albania,2016,HBS,N,CONS,1.1%,0.6%,,0.4%,7.6%,8.4%,1.8%
+ECA,ALB,Albania,2018,HBS,N,CONS,1.0%,0.2%,,0.1%,6.6%,9.6%,1.2%
+ECA,ALB,Albania,2017,HBS,N,CONS,1.4%,0.3%,,0.1%,7.0%,9.3%,1.7%
+ECA,ALB,Albania,2012,LSMS,N,CONS,1.8%,2.0%,6.7%,0.5%,3.0%,0.3%,1.9%
+LAC,ARG,Argentina,2013,EPHC-S2,U,INC,1.1%,1.6%,0.9%,0.0%,0.8%,0.3%,1.1%
+LAC,ARG,Argentina,2023,EPHC-S2,U,INC,1.2%,1.0%,0.5%,0.0%,0.4%,0.5%,1.2%
+LAC,ARG,Argentina,2010,EPHC-S2,U,INC,1.5%,1.9%,1.0%,0.0%,1.3%,0.3%,1.6%
+LAC,ARG,Argentina,2011,EPHC-S2,U,INC,1.2%,1.8%,1.1%,0.0%,1.2%,0.3%,1.2%
+LAC,ARG,Argentina,2021,EPHC-S2,U,INC,1.4%,1.1%,0.7%,0.0%,0.3%,0.4%,1.4%
+LAC,ARG,Argentina,2018,EPHC-S2,U,INC,1.6%,1.3%,0.7%,0.0%,0.7%,0.3%,1.7%
+LAC,ARG,Argentina,2019,EPHC-S2,U,INC,1.7%,1.5%,0.6%,0.0%,0.6%,0.3%,1.7%
+LAC,ARG,Argentina,2020,EPHC-S2,U,INC,2.2%,1.4%,0.7%,0.0%,0.9%,0.1%,2.2%
+LAC,ARG,Argentina,2014,EPHC-S2,U,INC,1.1%,1.4%,0.9%,0.0%,0.7%,0.4%,1.1%
+LAC,ARG,Argentina,2016,EPHC-S2,U,INC,1.3%,1.6%,1.2%,0.0%,0.6%,0.4%,1.3%
+LAC,ARG,Argentina,2012,EPHC-S2,U,INC,1.3%,1.6%,0.8%,0.0%,0.9%,0.3%,1.3%
+LAC,ARG,Argentina,2022,EPHC-S2,U,INC,1.3%,1.1%,0.7%,0.0%,0.4%,0.4%,1.3%
+LAC,ARG,Argentina,2024,EPHC-S2,U,INC,1.0%,1.0%,0.7%,0.0%,0.5%,0.4%,1.0%
+LAC,ARG,Argentina,2017,EPHC-S2,U,INC,1.1%,1.5%,0.7%,0.0%,0.7%,0.4%,1.1%
+ECA,ARM,Armenia,2022,ILCS,N,CONS,1.9%,0.0%,2.0%,0.0%,0.6%,1.7%,1.9%
+ECA,ARM,Armenia,2021,ILCS,N,CONS,2.1%,0.0%,1.8%,0.0%,0.4%,0.7%,2.1%
+ECA,ARM,Armenia,2023,ILCS,N,CONS,1.9%,0.0%,2.1%,0.0%,1.1%,2.0%,1.9%
+ECA,ARM,Armenia,2024,ILCS,N,CONS,0.8%,0.0%,1.7%,0.0%,0.6%,1.2%,0.8%
+ECA,ARM,Armenia,2017,ILCS,N,CONS,2.4%,0.1%,1.7%,0.3%,7.3%,0.3%,2.4%
+ECA,ARM,Armenia,2016,ILCS,N,CONS,2.5%,0.1%,2.2%,0.1%,7.9%,0.4%,2.5%
+ECA,ARM,Armenia,2018,ILCS,N,CONS,2.9%,0.0%,1.7%,0.1%,5.1%,0.4%,2.9%
+ECA,ARM,Armenia,2019,ILCS,N,CONS,2.4%,0.0%,2.0%,0.0%,2.4%,1.1%,2.4%
+ECA,ARM,Armenia,2014,ILCS,N,CONS,3.4%,0.0%,1.9%,0.2%,1.2%,0.6%,3.5%
+ECA,ARM,Armenia,2015,ILCS,N,CONS,2.9%,0.0%,2.1%,0.4%,0.9%,1.6%,2.9%
+ECA,ARM,Armenia,2020,ILCS,N,CONS,1.5%,0.1%,1.9%,0.0%,0.8%,1.6%,1.5%
+EAP,AUS,Australia,2010,SIH-HES-LIS,N,I,0.5%,2.6%,,0.0%,0.0%,,3.1%
+EAP,AUS,Australia,2020,SIH-LIS,N,I,0.9%,2.8%,,0.0%,0.0%,,3.7%
+EAP,AUS,Australia,2014,SIH-LIS,N,I,0.6%,2.1%,,0.0%,0.0%,,2.6%
+EAP,AUS,Australia,2016,SIH-HES-LIS,N,I,0.5%,1.6%,,0.0%,0.0%,,2.1%
+EAP,AUS,Australia,2018,SIH-LIS,N,I,0.6%,1.7%,,0.0%,0.0%,,2.3%
+ECA,AUT,Austria,2010,EU-SILC,N,INC,0.5%,0.3%,,0.0%,1.2%,0.5%,0.8%
+ECA,AUT,Austria,2018,EU-SILC,N,INC,0.6%,0.0%,,0.0%,0.5%,0.2%,0.6%
+ECA,AUT,Austria,2013,EU-SILC,N,INC,0.3%,0.0%,,0.0%,1.0%,0.3%,0.3%
+ECA,AUT,Austria,2009,EU-SILC,N,INC,0.7%,0.6%,,0.0%,,0.0%,1.2%
+ECA,AUT,Austria,2022,EU-SILC,N,INC,0.6%,0.0%,,0.0%,0.4%,0.5%,0.6%
+ECA,AUT,Austria,2015,EU-SILC,N,INC,0.7%,0.0%,,0.0%,0.9%,0.2%,0.7%
+ECA,AUT,Austria,2016,EU-SILC,N,INC,0.7%,0.0%,,0.0%,0.6%,0.3%,0.7%
+ECA,AUT,Austria,2011,EU-SILC,N,INC,0.5%,0.3%,,0.0%,1.0%,0.5%,0.8%
+ECA,AUT,Austria,2012,EU-SILC,N,INC,0.7%,0.5%,,0.0%,1.0%,0.2%,1.1%
+ECA,AUT,Austria,2020,EU-SILC,N,INC,0.7%,0.0%,,0.0%,,0.0%,0.7%
+ECA,AUT,Austria,2014,EU-SILC,N,INC,0.2%,0.0%,,0.0%,1.0%,0.5%,0.2%
+ECA,AUT,Austria,2008,EU-SILC,N,INC,0.5%,0.0%,,0.0%,1.3%,0.7%,0.5%
+ECA,AUT,Austria,2017,EU-SILC,N,INC,0.3%,0.0%,,0.0%,0.7%,0.5%,0.3%
+ECA,AUT,Austria,2021,EU-SILC,N,INC,0.5%,0.0%,,0.0%,,0.0%,0.5%
+ECA,AUT,Austria,2019,EU-SILC,N,INC,0.6%,0.0%,,0.0%,0.8%,0.7%,0.6%
+SSA,BDI,Burundi,2013,ECVMB,N,CONS,75.8%,66.3%,18.9%,91.8%,94.3%,20.6%,88.3%
+SSA,BDI,Burundi,2020,EICVMB,N,CONS,74.2%,44.1%,34.2%,90.6%,91.0%,12.0%,84.2%
+ECA,BEL,Belgium,2018,EU-SILC,N,INC,0.1%,0.5%,,0.0%,0.7%,0.3%,0.6%
+ECA,BEL,Belgium,2016,EU-SILC,N,INC,0.1%,1.9%,,0.0%,1.1%,0.4%,2.0%
+ECA,BEL,Belgium,2022,EU-SILC,N,INC,0.0%,0.6%,,0.0%,0.7%,0.6%,0.6%
+ECA,BEL,Belgium,2010,EU-SILC,N,INC,0.1%,1.4%,,0.0%,1.3%,0.9%,1.5%
+ECA,BEL,Belgium,2011,EU-SILC,N,INC,0.2%,1.3%,,0.0%,2.1%,0.8%,1.5%
+ECA,BEL,Belgium,2013,EU-SILC,N,INC,0.1%,1.4%,,0.0%,2.1%,0.7%,1.6%
+ECA,BEL,Belgium,2020,EU-SILC,N,INC,0.1%,0.5%,,0.0%,,0.0%,0.6%
+ECA,BEL,Belgium,2014,EU-SILC,N,INC,0.1%,0.9%,,0.0%,2.3%,0.7%,1.0%
+ECA,BEL,Belgium,2009,EU-SILC,N,INC,0.1%,1.9%,,0.0%,,0.0%,2.0%
+ECA,BEL,Belgium,2017,EU-SILC,N,INC,0.2%,1.9%,,0.0%,0.9%,0.3%,2.1%
+ECA,BEL,Belgium,2015,EU-SILC,N,INC,0.1%,1.9%,,0.0%,1.7%,0.5%,2.0%
+ECA,BEL,Belgium,2008,EU-SILC,N,INC,0.1%,1.9%,,0.0%,0.6%,0.8%,2.0%
+ECA,BEL,Belgium,2023,EU-SILC,N,INC,0.1%,0.6%,,0.0%,,0.0%,0.6%
+ECA,BEL,Belgium,2019,EU-SILC,N,INC,0.1%,0.6%,,0.0%,0.7%,0.4%,0.6%
+ECA,BEL,Belgium,2012,EU-SILC,N,INC,0.2%,0.9%,,0.0%,2.0%,0.7%,1.0%
+ECA,BEL,Belgium,2021,EU-SILC,N,INC,0.0%,0.6%,,0.0%,,0.0%,0.7%
+SSA,BEN,Benin,2021,EHCVM,N,CONS,27.2%,48.7%,31.7%,34.8%,76.6%,24.1%,51.1%
+SSA,BEN,Benin,2018,EHCVM,N,CONS,37.2%,49.6%,31.5%,54.3%,80.0%,22.1%,59.1%
+SSA,BEN,Benin,2015,EMICOV,N,CONS,65.8%,61.5%,25.5%,69.0%,70.7%,26.9%,78.3%
+SSA,BFA,Burkina Faso,2014,EMC,N,CONS,58.7%,64.7%,58.0%,79.3%,63.3%,20.6%,78.4%
+SSA,BFA,Burkina Faso,2021,EHCVM,N,CONS,42.1%,47.4%,51.0%,35.3%,58.7%,17.3%,60.0%
+SSA,BFA,Burkina Faso,2018,EHCVM,N,CONS,47.7%,55.9%,50.9%,47.2%,69.6%,19.7%,66.0%
+SAR,BGD,Bangladesh,2016,HIES,N,CONS,19.5%,22.0%,8.4%,23.6%,54.5%,2.8%,25.6%
+SAR,BGD,Bangladesh,2010,HIES,N,CONS,25.1%,29.1%,16.8%,43.6%,48.3%,3.8%,35.8%
+SAR,BGD,Bangladesh,2022,HIES,N,CONS,5.9%,9.5%,6.7%,2.4%,27.5%,2.0%,7.4%
+ECA,BGR,Bulgaria,2013,EU-SILC,N,INC,3.3%,0.9%,,0.0%,20.6%,12.5%,3.9%
+ECA,BGR,Bulgaria,2012,EU-SILC,N,INC,3.0%,1.3%,,0.0%,21.3%,13.8%,3.9%
+ECA,BGR,Bulgaria,2022,EU-SILC,N,INC,1.1%,0.5%,,0.0%,9.6%,4.9%,1.6%
+ECA,BGR,Bulgaria,2018,EU-SILC,N,INC,1.5%,0.8%,,0.0%,13.7%,7.9%,2.2%
+ECA,BGR,Bulgaria,2015,EU-SILC,N,INC,4.6%,1.0%,,0.0%,18.5%,11.2%,5.1%
+ECA,BGR,Bulgaria,2016,EU-SILC,N,INC,3.1%,1.0%,,0.0%,16.7%,10.4%,3.7%
+ECA,BGR,Bulgaria,2011,EU-SILC,N,INC,3.4%,1.3%,,0.0%,22.4%,13.9%,4.5%
+ECA,BGR,Bulgaria,2014,EU-SILC,N,INC,2.7%,1.2%,,0.0%,18.6%,11.6%,3.5%
+ECA,BGR,Bulgaria,2017,EU-SILC,N,INC,2.0%,0.7%,,0.0%,15.3%,9.4%,2.5%
+ECA,BGR,Bulgaria,2021,EU-SILC,N,INC,1.2%,0.6%,,0.0%,,0.0%,1.9%
+ECA,BGR,Bulgaria,2020,EU-SILC,N,INC,0.7%,0.6%,,0.0%,,0.0%,1.3%
+ECA,BGR,Bulgaria,2010,EU-SILC,N,INC,2.7%,1.2%,,0.0%,24.8%,15.2%,3.6%
+ECA,BGR,Bulgaria,2023,EU-SILC,N,INC,1.0%,0.4%,,0.0%,,0.0%,1.3%
+ECA,BGR,Bulgaria,2008,EU-SILC,N,INC,1.9%,0.9%,,0.0%,,0.0%,2.7%
+ECA,BGR,Bulgaria,2019,EU-SILC,N,INC,1.6%,0.6%,,0.0%,13.2%,7.4%,2.1%
+ECA,BLR,Belarus,2012,HHS,N,CONS,0.1%,0.0%,,,13.2%,10.9%,10.8%
+ECA,BLR,Belarus,2011,HHS,N,CONS,0.1%,0.1%,,,12.7%,10.7%,10.5%
+ECA,BLR,Belarus,2017,HHS,N,CONS,0.0%,0.0%,,,6.8%,5.1%,5.0%
+ECA,BLR,Belarus,2019,HHS,N,CONS,0.0%,0.0%,,,4.6%,3.3%,3.2%
+ECA,BLR,Belarus,2014,HHS,N,CONS,0.0%,0.0%,,,9.0%,7.4%,7.4%
+ECA,BLR,Belarus,2013,HHS,N,CONS,0.0%,0.0%,,,10.6%,8.7%,8.6%
+ECA,BLR,Belarus,2010,HHS,N,CONS,0.2%,0.0%,,,12.2%,10.4%,10.2%
+ECA,BLR,Belarus,2018,HHS,N,CONS,0.0%,0.0%,,,5.3%,4.4%,4.3%
+LAC,BLZ,Belize,2018,HBS,N,CONS,1.0%,7.6%,4.1%,5.3%,19.4%,1.7%,2.7%
+LAC,BOL,Bolivia,2015,EH,N,INC,6.2%,15.2%,3.8%,8.4%,41.3%,10.8%,11.4%
+LAC,BOL,Bolivia,2014,EH,N,INC,5.6%,18.2%,4.4%,9.6%,47.6%,7.9%,11.8%
+LAC,BOL,Bolivia,2024,EH,N,INC,2.1%,9.6%,1.3%,2.7%,24.8%,9.2%,4.3%
+LAC,BOL,Bolivia,2020,EH,N,INC,4.2%,13.9%,2.1%,4.4%,17.7%,6.6%,7.6%
+LAC,BOL,Bolivia,2016,EH,N,INC,7.2%,16.8%,3.1%,7.3%,40.2%,11.7%,12.7%
+LAC,BOL,Bolivia,2017,EH,N,INC,6.4%,16.1%,1.2%,7.2%,38.2%,9.7%,10.9%
+LAC,BOL,Bolivia,2023,EH,N,INC,2.8%,9.8%,1.1%,3.1%,29.4%,8.3%,5.5%
+LAC,BOL,Bolivia,2018,EH,N,INC,4.7%,15.3%,1.6%,6.2%,36.7%,9.4%,9.7%
+LAC,BOL,Bolivia,2012,EH,N,INC,7.9%,17.6%,3.1%,8.9%,45.4%,8.9%,12.8%
+LAC,BOL,Bolivia,2021,EH,N,INC,3.1%,12.1%,1.4%,2.9%,30.0%,9.9%,5.6%
+LAC,BOL,Bolivia,2019,EH,N,INC,3.1%,13.3%,2.2%,4.9%,33.5%,7.4%,6.7%
+LAC,BOL,Bolivia,2011,EH,N,INC,6.9%,17.6%,3.8%,11.5%,38.2%,17.9%,14.0%
+LAC,BOL,Bolivia,2013,EH,N,INC,6.8%,16.7%,3.1%,9.5%,41.1%,8.7%,12.1%
+LAC,BOL,Bolivia,2022,EH,N,INC,3.3%,10.0%,3.8%,3.2%,27.7%,7.8%,5.6%
+LAC,BRA,Brazil,2023,PNADC-E1,N,INC,3.8%,13.4%,0.4%,0.2%,32.4%,1.2%,4.3%
+LAC,BRA,Brazil,2019,PNADC-E1,N,INC,7.0%,15.2%,0.5%,0.2%,34.5%,1.8%,7.7%
+LAC,BRA,Brazil,2017,PNADC-E1,N,INC,7.0%,16.6%,0.6%,0.2%,36.1%,2.1%,7.7%
+LAC,BRA,Brazil,2018,PNADC-E1,N,INC,6.9%,15.9%,0.5%,0.3%,36.0%,1.8%,7.6%
+LAC,BRA,Brazil,2016,PNADC-E1,N,INC,6.5%,17.2%,0.6%,0.3%,36.5%,2.0%,7.3%
+LAC,BRA,Brazil,2022,PNADC-E1,N,INC,4.9%,13.2%,0.4%,0.2%,32.8%,1.3%,5.4%
+LAC,BRA,Brazil,2024,PNADC-E1,N,INC,3.0%,12.7%,0.3%,0.2%,31.6%,1.1%,3.4%
+LAC,BRB,Barbados,2016,BSLC,N,CONS,0.5%,0.4%,0.2%,3.0%,4.1%,0.9%,0.7%
+SAR,BTN,Bhutan,2017,BLSS,N,CONS,2.6%,40.8%,4.1%,1.9%,14.3%,0.4%,4.9%
+SAR,BTN,Bhutan,2022,BLSS,N,CONS,0.0%,16.5%,3.4%,0.3%,8.5%,0.1%,2.2%
+SAR,BTN,Bhutan,2012,BLSS,N,CONS,3.6%,49.9%,6.5%,12.9%,33.8%,1.7%,12.3%
+SSA,BWA,Botswana,2015,BMTHS,N,CONS,21.0%,7.5%,4.2%,35.5%,52.0%,3.7%,25.6%
+ECA,CHE,Switzerland,2009,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.1%
+ECA,CHE,Switzerland,2016,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.0%,0.1%,0.1%
+ECA,CHE,Switzerland,2018,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.1%,0.1%,0.1%
+ECA,CHE,Switzerland,2020,EU-SILC,N,INC,0.1%,0.1%,,0.0%,,0.0%,0.1%
+ECA,CHE,Switzerland,2013,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.2%,0.2%,0.0%
+ECA,CHE,Switzerland,2019,EU-SILC,N,INC,0.0%,0.1%,,0.0%,0.0%,0.1%,0.1%
+ECA,CHE,Switzerland,2008,EU-SILC,N,INC,0.1%,0.1%,,0.0%,,0.0%,0.2%
+ECA,CHE,Switzerland,2010,EU-SILC,N,INC,0.1%,0.0%,,0.0%,0.1%,0.1%,0.1%
+ECA,CHE,Switzerland,2015,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.0%,0.0%,0.0%
+ECA,CHE,Switzerland,2021,EU-SILC,N,INC,0.0%,0.1%,,0.0%,,0.0%,0.1%
+ECA,CHE,Switzerland,2014,EU-SILC,N,INC,0.0%,0.1%,,0.0%,0.0%,0.1%,0.1%
+ECA,CHE,Switzerland,2012,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.0%,0.0%,0.0%
+ECA,CHE,Switzerland,2017,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.0%,0.1%,0.0%
+ECA,CHE,Switzerland,2022,EU-SILC,N,INC,0.2%,0.1%,,0.0%,,0.0%,0.3%
+ECA,CHE,Switzerland,2011,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.1%,0.1%,0.0%
+LAC,CHL,Chile,2011,CASEN,N,INC,1.7%,4.5%,0.5%,0.3%,0.5%,1.6%,1.7%
+LAC,CHL,Chile,2024,CASEN,N,INC,0.4%,2.5%,0.5%,0.4%,1.0%,1.1%,0.4%
+LAC,CHL,Chile,2020,CASEN,N,INC,1.7%,3.2%,3.2%,,1.5%,1.1%,2.6%
+LAC,CHL,Chile,2013,CASEN,N,INC,0.8%,3.9%,0.4%,0.3%,0.5%,1.0%,0.9%
+LAC,CHL,Chile,2015,CASEN,N,INC,0.7%,3.5%,0.3%,0.2%,0.5%,0.9%,0.7%
+LAC,CHL,Chile,2022,CASEN,N,INC,0.6%,3.2%,0.4%,0.3%,1.2%,1.2%,0.7%
+LAC,CHL,Chile,2017,CASEN,N,INC,0.5%,3.3%,0.4%,0.3%,0.6%,1.3%,0.6%
+SSA,CIV,Côte d'Ivoire,2018,EHCVM,N,CONS,21.7%,47.6%,30.4%,18.1%,64.4%,20.7%,41.5%
+SSA,CIV,Côte d'Ivoire,2015,ENV,N,CONS,46.6%,53.1%,25.6%,37.4%,59.5%,23.3%,59.8%
+SSA,CIV,Côte d'Ivoire,2021,EHCVM,N,CONS,20.8%,42.6%,24.7%,9.3%,59.9%,17.3%,34.9%
+SSA,CMR,Cameroon,2014,ECAM-IV,N,CONS,29.0%,24.3%,15.9%,1.2%,38.9%,23.2%,39.5%
+SSA,CMR,Cameroon,2021,ECAM-V,N,CONS,26.7%,56.0%,24.2%,36.9%,52.5%,19.1%,42.7%
+SSA,COD,"Congo, Dem. Rep.",2012,E123,N,CONS,78.9%,21.9%,8.0%,83.0%,80.0%,47.9%,83.8%
+SSA,COD,"Congo, Dem. Rep.",2020,EGI-ODD,N,CONS,85.3%,19.0%,10.2%,68.9%,81.7%,45.3%,88.0%
+SSA,COG,"Congo, Rep.",2011,ECOM,N,CONS,39.2%,13.2%,2.3%,29.9%,47.3%,23.4%,44.5%
+LAC,COL,Colombia,2024,GEIH,N,INC,8.5%,4.7%,2.0%,0.9%,5.7%,2.1%,8.8%
+LAC,COL,Colombia,2015,GEIH,N,INC,10.2%,6.8%,3.0%,2.1%,11.1%,2.4%,10.9%
+LAC,COL,Colombia,2021,GEIH,N,INC,11.2%,5.1%,2.8%,1.1%,7.7%,1.7%,11.5%
+LAC,COL,Colombia,2017,GEIH,N,INC,9.5%,6.1%,2.7%,1.8%,9.2%,2.5%,10.1%
+LAC,COL,Colombia,2011,GEIH,N,INC,11.3%,7.6%,3.6%,3.1%,13.0%,2.5%,12.4%
+LAC,COL,Colombia,2016,GEIH,N,INC,10.1%,6.3%,2.8%,1.9%,9.3%,2.4%,10.6%
+LAC,COL,Colombia,2013,GEIH,N,INC,11.8%,7.4%,3.1%,2.7%,12.3%,2.7%,12.8%
+LAC,COL,Colombia,2019,GEIH,N,INC,11.3%,5.4%,2.9%,1.6%,8.7%,2.6%,11.7%
+LAC,COL,Colombia,2014,GEIH,N,INC,10.9%,6.9%,3.1%,2.6%,12.2%,2.4%,11.7%
+LAC,COL,Colombia,2010,GEIH,N,INC,13.3%,8.0%,3.5%,3.3%,13.1%,2.8%,14.5%
+LAC,COL,Colombia,2012,GEIH,N,INC,12.7%,7.9%,3.7%,3.2%,13.5%,2.7%,13.8%
+LAC,COL,Colombia,2018,GEIH,N,INC,9.8%,5.8%,2.7%,1.8%,8.9%,2.7%,10.4%
+LAC,COL,Colombia,2022,GEIH,N,INC,9.3%,5.0%,2.7%,1.4%,6.9%,3.0%,9.7%
+LAC,COL,Colombia,2023,GEIH,N,INC,8.6%,5.0%,2.2%,1.3%,6.5%,2.7%,9.0%
+LAC,COL,Colombia,2020,GEIH,N,INC,14.0%,5.6%,3.0%,1.8%,9.4%,3.2%,14.4%
+SSA,COM,Comoros,2014,EESIC,N,CONS,31.4%,15.3%,7.3%,28.5%,67.2%,6.4%,36.6%
+SSA,COM,Comoros,2024,EHCVM,N,CONS,5.1%,20.8%,12.8%,11.0%,51.4%,24.1%,14.0%
+SSA,COM,Comoros,2020,EHCVM,N,CONS,8.9%,28.4%,8.5%,34.7%,49.0%,13.8%,20.0%
+SSA,CPV,Cabo Verde,2015,IDRF,N,CONS,14.6%,11.6%,2.7%,9.9%,30.2%,11.1%,17.0%
+LAC,CRI,Costa Rica,2010,ENAHO,N,INC,2.2%,5.1%,1.8%,0.9%,4.2%,1.0%,2.7%
+LAC,CRI,Costa Rica,2022,ENAHO,N,INC,1.6%,3.9%,0.4%,0.2%,1.5%,0.2%,1.7%
+LAC,CRI,Costa Rica,2025,ENAHO,N,INC,0.8%,3.7%,0.4%,0.1%,1.2%,0.1%,0.8%
+LAC,CRI,Costa Rica,2015,ENAHO,N,INC,2.4%,4.5%,1.4%,0.6%,2.5%,0.5%,2.7%
+LAC,CRI,Costa Rica,2020,ENAHO,N,INC,3.4%,3.4%,0.5%,0.1%,1.7%,0.1%,3.4%
+LAC,CRI,Costa Rica,2012,ENAHO,N,INC,2.6%,4.5%,1.7%,0.3%,2.8%,0.7%,2.8%
+LAC,CRI,Costa Rica,2016,ENAHO,N,INC,2.4%,4.8%,1.0%,0.5%,2.7%,0.6%,2.7%
+LAC,CRI,Costa Rica,2023,ENAHO,N,INC,1.5%,3.7%,0.5%,0.2%,1.3%,0.3%,1.6%
+LAC,CRI,Costa Rica,2014,ENAHO,N,INC,2.4%,4.4%,1.0%,0.6%,2.5%,0.5%,2.6%
+LAC,CRI,Costa Rica,2018,ENAHO,N,INC,2.3%,4.3%,1.0%,0.3%,2.4%,0.4%,2.5%
+LAC,CRI,Costa Rica,2017,ENAHO,N,INC,1.7%,4.6%,0.9%,0.3%,2.5%,0.4%,2.0%
+LAC,CRI,Costa Rica,2021,ENAHO,N,INC,2.2%,3.7%,0.5%,0.3%,2.1%,0.3%,2.2%
+LAC,CRI,Costa Rica,2013,ENAHO,N,INC,2.6%,4.4%,1.4%,0.3%,2.9%,0.6%,2.9%
+LAC,CRI,Costa Rica,2019,ENAHO,N,INC,1.7%,4.0%,0.5%,0.3%,2.0%,0.4%,1.8%
+LAC,CRI,Costa Rica,2024,ENAHO,N,INC,1.3%,3.3%,0.4%,0.1%,1.2%,0.2%,1.3%
+LAC,CRI,Costa Rica,2011,ENAHO,N,INC,2.7%,4.6%,1.7%,0.5%,3.5%,0.8%,3.0%
+ECA,CYP,Cyprus,2008,EU-SILC,N,INC,0.0%,2.8%,,0.0%,,0.0%,2.8%
+ECA,CYP,Cyprus,2009,EU-SILC,N,INC,0.1%,2.3%,,0.0%,,0.0%,2.5%
+ECA,CYP,Cyprus,2010,EU-SILC,N,INC,0.1%,2.5%,,0.0%,1.2%,1.1%,2.6%
+ECA,CYP,Cyprus,2019,EU-SILC,N,INC,0.2%,1.1%,,0.0%,0.4%,0.5%,1.3%
+ECA,CYP,Cyprus,2023,EU-SILC,N,INC,0.0%,1.0%,,0.0%,,0.0%,1.0%
+ECA,CYP,Cyprus,2020,EU-SILC,N,INC,0.0%,1.1%,,0.0%,,0.0%,1.1%
+ECA,CYP,Cyprus,2012,EU-SILC,N,INC,0.0%,1.9%,,0.0%,1.1%,1.0%,1.9%
+ECA,CYP,Cyprus,2016,EU-SILC,N,INC,0.1%,1.5%,,0.0%,0.6%,0.6%,1.6%
+ECA,CYP,Cyprus,2021,EU-SILC,N,INC,0.0%,0.9%,,0.0%,,0.0%,1.0%
+ECA,CYP,Cyprus,2013,EU-SILC,N,INC,0.1%,1.8%,,0.0%,1.0%,1.0%,1.9%
+ECA,CYP,Cyprus,2022,EU-SILC,N,INC,0.0%,0.8%,,0.0%,,0.0%,0.8%
+ECA,CYP,Cyprus,2018,EU-SILC,N,INC,0.1%,1.3%,,0.0%,0.5%,0.5%,1.3%
+ECA,CYP,Cyprus,2011,EU-SILC,N,INC,0.0%,2.0%,,0.0%,0.9%,0.9%,2.1%
+ECA,CYP,Cyprus,2017,EU-SILC,N,INC,0.1%,1.4%,,0.0%,0.5%,0.5%,1.4%
+ECA,CYP,Cyprus,2015,EU-SILC,N,INC,0.0%,1.6%,,0.0%,0.7%,0.7%,1.6%
+ECA,CYP,Cyprus,2014,EU-SILC,N,INC,0.1%,1.5%,,0.0%,0.9%,0.9%,1.6%
+ECA,CZE,Czechia,2016,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.4%,0.3%,0.0%
+ECA,CZE,Czechia,2008,EU-SILC,N,INC,0.1%,0.0%,,0.0%,,0.0%,0.1%
+ECA,CZE,Czechia,2023,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.0%
+ECA,CZE,Czechia,2019,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.3%,0.2%,0.0%
+ECA,CZE,Czechia,2012,EU-SILC,N,INC,0.1%,0.0%,,0.0%,0.9%,0.5%,0.1%
+ECA,CZE,Czechia,2014,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.6%,0.3%,0.0%
+ECA,CZE,Czechia,2015,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.5%,0.3%,0.0%
+ECA,CZE,Czechia,2010,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.7%,0.5%,0.1%
+ECA,CZE,Czechia,2018,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.4%,0.2%,0.0%
+ECA,CZE,Czechia,2020,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.0%
+ECA,CZE,Czechia,2017,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.5%,0.3%,0.0%
+ECA,CZE,Czechia,2011,EU-SILC,N,INC,0.1%,0.0%,,0.0%,0.9%,0.6%,0.1%
+ECA,CZE,Czechia,2021,EU-SILC,N,INC,0.1%,0.0%,,0.0%,,0.0%,0.1%
+ECA,CZE,Czechia,2009,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.0%
+ECA,CZE,Czechia,2022,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.0%
+ECA,CZE,Czechia,2013,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.7%,0.3%,0.1%
+ECA,DEU,Germany,2022,GSOEP-LIS,N,I,0.7%,2.1%,3.9%,0.0%,0.0%,,1.3%
+ECA,DEU,Germany,2012,GSOEP-LIS,N,I,0.1%,1.2%,2.7%,0.0%,0.0%,,0.1%
+ECA,DEU,Germany,2017,GSOEP-LIS,N,I,0.2%,2.0%,2.1%,0.0%,0.0%,,0.2%
+ECA,DEU,Germany,2011,GSOEP-LIS,N,I,0.1%,0.7%,3.0%,0.0%,0.0%,,0.1%
+ECA,DEU,Germany,2014,GSOEP-LIS,N,I,0.1%,1.4%,2.3%,0.0%,0.0%,,0.3%
+ECA,DEU,Germany,2018,GSOEP-LIS,N,I,0.1%,1.9%,2.5%,0.0%,0.0%,,0.2%
+ECA,DEU,Germany,2021,GSOEP-LIS,N,I,0.6%,3.3%,3.4%,0.0%,0.0%,,1.2%
+ECA,DEU,Germany,2020,GSOEP-LIS,N,I,0.3%,1.7%,2.6%,0.0%,0.0%,,0.4%
+ECA,DEU,Germany,2010,GSOEP-LIS,N,I,0.1%,0.8%,2.7%,0.0%,0.0%,,0.2%
+ECA,DEU,Germany,2015,GSOEP-LIS,N,I,0.1%,1.0%,2.2%,0.0%,0.0%,,0.1%
+ECA,DEU,Germany,2019,GSOEP-LIS,N,I,0.2%,1.8%,2.5%,0.0%,0.0%,,0.3%
+ECA,DEU,Germany,2013,GSOEP-LIS,N,I,0.0%,1.3%,2.5%,0.0%,0.0%,,0.1%
+MNA,DJI,Djibouti,2012,EDAM,N,CONS,26.4%,32.9%,26.4%,45.4%,59.6%,7.0%,37.7%
+MNA,DJI,Djibouti,2017,EDAM,N,CONS,25.4%,29.1%,18.0%,34.2%,45.4%,7.1%,33.0%
+ECA,DNK,Denmark,2011,EU-SILC,N,INC,0.0%,1.0%,,0.0%,0.4%,2.4%,1.0%
+ECA,DNK,Denmark,2014,EU-SILC,N,INC,0.2%,1.9%,,0.0%,0.6%,2.2%,2.0%
+ECA,DNK,Denmark,2010,EU-SILC,N,INC,0.1%,1.1%,,0.0%,0.6%,2.4%,1.2%
+ECA,DNK,Denmark,2008,EU-SILC,N,INC,0.3%,2.2%,,0.0%,0.0%,0.7%,2.5%
+ECA,DNK,Denmark,2015,EU-SILC,N,INC,0.2%,0.9%,,0.0%,0.6%,2.4%,1.0%
+ECA,DNK,Denmark,2019,EU-SILC,N,INC,0.3%,0.4%,,0.0%,0.5%,2.0%,0.7%
+ECA,DNK,Denmark,2018,EU-SILC,N,INC,0.2%,0.3%,,0.0%,0.3%,1.8%,0.5%
+ECA,DNK,Denmark,2022,EU-SILC,N,INC,0.2%,0.5%,,0.0%,,0.0%,0.7%
+ECA,DNK,Denmark,2017,EU-SILC,N,INC,0.1%,0.4%,,0.0%,0.4%,1.9%,0.5%
+ECA,DNK,Denmark,2016,EU-SILC,N,INC,0.3%,0.4%,,0.0%,0.4%,2.0%,0.6%
+ECA,DNK,Denmark,2012,EU-SILC,N,INC,0.0%,1.1%,,0.0%,0.6%,2.1%,1.1%
+ECA,DNK,Denmark,2020,EU-SILC,N,INC,0.2%,0.6%,,0.0%,,0.0%,0.8%
+ECA,DNK,Denmark,2021,EU-SILC,N,INC,0.2%,0.6%,,0.0%,,0.0%,0.7%
+ECA,DNK,Denmark,2023,EU-SILC,N,INC,0.4%,0.6%,,0.0%,,0.0%,0.8%
+ECA,DNK,Denmark,2009,EU-SILC,N,INC,0.6%,1.7%,,0.0%,0.0%,0.8%,2.2%
+ECA,DNK,Denmark,2013,EU-SILC,N,INC,0.3%,1.4%,,0.0%,0.5%,2.3%,1.6%
+LAC,DOM,Dominican Republic,2011,ENFT,N,INC,5.3%,16.5%,2.6%,1.4%,2.8%,24.8%,7.8%
+LAC,DOM,Dominican Republic,2024,ECNFT-Q03,N,INC,0.8%,13.9%,3.8%,0.4%,4.5%,6.0%,1.6%
+LAC,DOM,Dominican Republic,2019,ECNFT-Q03,N,INC,1.0%,12.4%,6.3%,0.7%,6.5%,5.9%,2.6%
+LAC,DOM,Dominican Republic,2021,ECNFT-Q03,N,INC,1.3%,12.2%,5.4%,0.5%,5.5%,4.7%,2.2%
+LAC,DOM,Dominican Republic,2012,ENFT,N,INC,5.4%,16.1%,2.4%,1.1%,3.1%,23.8%,7.3%
+LAC,DOM,Dominican Republic,2022,ECNFT-Q03,N,INC,1.0%,13.2%,6.3%,0.3%,5.2%,5.1%,2.2%
+LAC,DOM,Dominican Republic,2013,ENFT,N,INC,4.4%,15.5%,1.6%,1.0%,3.5%,24.1%,6.5%
+LAC,DOM,Dominican Republic,2014,ENFT,N,INC,4.1%,14.7%,2.1%,0.8%,2.4%,22.4%,5.8%
+LAC,DOM,Dominican Republic,2020,ECNFT-Q03,N,INC,1.3%,13.1%,8.8%,0.6%,5.7%,5.2%,3.2%
+LAC,DOM,Dominican Republic,2016,ENFT,N,INC,3.0%,13.3%,1.6%,0.5%,2.0%,17.6%,4.5%
+LAC,DOM,Dominican Republic,2017,ECNFT-Q03,N,INC,1.5%,13.6%,5.7%,0.9%,7.0%,4.8%,3.3%
+LAC,DOM,Dominican Republic,2018,ECNFT-Q03,N,INC,1.1%,14.3%,3.8%,0.9%,6.7%,5.5%,2.7%
+LAC,DOM,Dominican Republic,2023,ECNFT-Q03,N,INC,1.3%,13.4%,4.0%,0.4%,5.0%,5.6%,2.2%
+LAC,DOM,Dominican Republic,2010,ENFT,N,INC,5.5%,17.8%,2.8%,1.2%,3.3%,22.5%,7.8%
+LAC,DOM,Dominican Republic,2015,ENFT,N,INC,3.3%,13.5%,1.7%,0.8%,2.4%,21.6%,4.8%
+LAC,ECU,Ecuador,2024,ENEMDU,N,INC,7.3%,3.8%,4.0%,2.3%,9.0%,7.5%,8.2%
+LAC,ECU,Ecuador,2014,ENEMDU,N,INC,4.0%,4.7%,2.0%,1.0%,10.2%,4.3%,4.8%
+LAC,ECU,Ecuador,2017,ENEMDU,N,INC,4.3%,4.4%,2.0%,0.8%,9.4%,3.9%,4.8%
+LAC,ECU,Ecuador,2023,ENEMDU,N,INC,4.7%,3.4%,3.3%,2.0%,8.7%,6.0%,5.7%
+LAC,ECU,Ecuador,2019,ENEMDU,N,INC,4.6%,3.9%,2.9%,1.4%,9.4%,4.7%,5.4%
+LAC,ECU,Ecuador,2018,ENEMDU,N,INC,4.7%,3.8%,2.3%,1.2%,9.6%,4.4%,5.4%
+LAC,ECU,Ecuador,2015,ENEMDU,N,INC,4.8%,4.5%,1.7%,1.3%,9.7%,3.7%,5.4%
+LAC,ECU,Ecuador,2011,ENEMDU,N,INC,6.4%,6.9%,2.7%,2.9%,14.7%,7.7%,8.2%
+LAC,ECU,Ecuador,2025,ENEMDU,N,INC,3.4%,3.9%,1.5%,2.9%,8.4%,7.0%,5.9%
+LAC,ECU,Ecuador,2013,ENEMDU,N,INC,4.5%,5.8%,2.4%,2.0%,13.1%,5.3%,5.7%
+LAC,ECU,Ecuador,2012,ENEMDU,N,INC,6.0%,6.8%,2.6%,2.9%,12.6%,6.7%,7.4%
+LAC,ECU,Ecuador,2010,ENEMDU,N,INC,7.8%,6.7%,3.7%,2.6%,15.4%,5.2%,9.3%
+LAC,ECU,Ecuador,2022,ENEMDU,N,INC,4.4%,3.1%,1.7%,3.1%,8.1%,5.3%,5.2%
+LAC,ECU,Ecuador,2020,ENEMDU,N,INC,8.4%,3.7%,2.3%,2.8%,8.8%,5.8%,9.0%
+LAC,ECU,Ecuador,2016,ENEMDU,N,INC,5.0%,4.1%,1.7%,1.2%,9.6%,3.6%,5.8%
+LAC,ECU,Ecuador,2021,ENEMDU,N,INC,5.3%,3.0%,2.3%,1.6%,8.8%,3.7%,5.9%
+MNA,EGY,"Egypt, Arab Rep.",2010,HIECS,N,CONS,1.5%,14.2%,8.2%,0.4%,,,3.9%
+MNA,EGY,"Egypt, Arab Rep.",2015,HIECS,N,CONS,1.2%,11.5%,6.3%,0.7%,4.0%,4.4%,2.9%
+MNA,EGY,"Egypt, Arab Rep.",2019,HIECS,N,CONS,2.0%,9.9%,3.7%,0.2%,2.4%,0.3%,2.8%
+MNA,EGY,"Egypt, Arab Rep.",2017,HIECS,N,CONS,3.1%,10.6%,4.2%,0.5%,3.2%,0.8%,4.0%
+MNA,EGY,"Egypt, Arab Rep.",2021,HIECS,N,CONS,1.4%,8.9%,3.3%,0.2%,2.0%,7.8%,2.0%
+MNA,EGY,"Egypt, Arab Rep.",2012,HIECS,N,CONS,1.2%,14.1%,7.2%,0.3%,11.4%,1.1%,3.2%
+ECA,ESP,Spain,2013,EU-SILC,N,INC,1.3%,4.0%,,0.0%,0.1%,0.1%,5.3%
+ECA,ESP,Spain,2018,EU-SILC,N,INC,1.0%,3.0%,,0.0%,0.4%,0.3%,3.9%
+ECA,ESP,Spain,2009,EU-SILC,N,INC,0.9%,2.1%,,0.0%,0.0%,0.0%,2.9%
+ECA,ESP,Spain,2011,EU-SILC,N,INC,1.3%,1.9%,,0.0%,0.1%,0.1%,3.2%
+ECA,ESP,Spain,2020,EU-SILC,N,INC,1.1%,3.2%,,0.0%,,0.0%,4.2%
+ECA,ESP,Spain,2010,EU-SILC,N,INC,0.7%,2.4%,,0.0%,0.0%,0.0%,3.1%
+ECA,ESP,Spain,2021,EU-SILC,N,INC,0.7%,2.8%,,0.0%,,0.0%,3.4%
+ECA,ESP,Spain,2008,EU-SILC,N,INC,0.6%,2.1%,,0.0%,0.0%,0.0%,2.7%
+ECA,ESP,Spain,2016,EU-SILC,N,INC,1.3%,3.5%,,0.0%,0.1%,0.1%,4.7%
+ECA,ESP,Spain,2022,EU-SILC,N,INC,0.8%,2.7%,,0.0%,,0.0%,3.5%
+ECA,ESP,Spain,2017,EU-SILC,N,INC,0.8%,3.4%,,0.0%,0.2%,0.2%,4.1%
+ECA,ESP,Spain,2014,EU-SILC,N,INC,0.9%,4.3%,,0.0%,0.1%,0.1%,5.2%
+ECA,ESP,Spain,2023,EU-SILC,N,INC,0.8%,2.5%,,0.0%,,0.0%,3.2%
+ECA,ESP,Spain,2012,EU-SILC,N,INC,1.0%,1.7%,,0.0%,0.1%,0.1%,2.7%
+ECA,ESP,Spain,2019,EU-SILC,N,INC,0.9%,2.7%,,0.0%,0.4%,0.2%,3.6%
+ECA,ESP,Spain,2015,EU-SILC,N,INC,1.1%,4.0%,,0.0%,0.3%,0.3%,5.0%
+ECA,EST,Estonia,2009,EU-SILC,N,INC,0.8%,0.1%,,0.0%,,0.0%,0.8%
+ECA,EST,Estonia,2014,EU-SILC,N,INC,1.0%,0.1%,,0.0%,6.9%,7.3%,1.1%
+ECA,EST,Estonia,2020,EU-SILC,N,INC,0.4%,0.0%,,0.0%,,0.0%,0.4%
+ECA,EST,Estonia,2011,EU-SILC,N,INC,1.2%,0.1%,,0.0%,8.6%,9.5%,1.2%
+ECA,EST,Estonia,2013,EU-SILC,N,INC,1.1%,0.1%,,0.0%,7.2%,8.2%,1.1%
+ECA,EST,Estonia,2018,EU-SILC,N,INC,0.4%,0.0%,,0.0%,4.7%,5.8%,0.4%
+ECA,EST,Estonia,2021,EU-SILC,N,INC,0.3%,0.1%,,0.0%,,0.0%,0.4%
+ECA,EST,Estonia,2016,EU-SILC,N,INC,0.6%,0.0%,,0.0%,6.1%,7.0%,0.6%
+ECA,EST,Estonia,2019,EU-SILC,N,INC,0.7%,0.1%,,0.0%,4.0%,5.2%,0.8%
+ECA,EST,Estonia,2012,EU-SILC,N,INC,1.0%,0.1%,,0.0%,8.0%,9.2%,1.1%
+ECA,EST,Estonia,2015,EU-SILC,N,INC,0.7%,0.1%,,0.0%,6.9%,7.5%,0.7%
+ECA,EST,Estonia,2022,EU-SILC,N,INC,0.5%,0.1%,,0.0%,,0.0%,0.6%
+ECA,EST,Estonia,2023,EU-SILC,N,INC,0.3%,0.0%,,0.0%,,0.0%,0.4%
+ECA,EST,Estonia,2010,EU-SILC,N,INC,1.0%,0.0%,,0.0%,9.6%,10.5%,1.1%
+ECA,EST,Estonia,2017,EU-SILC,N,INC,0.5%,0.0%,,0.0%,5.3%,6.6%,0.6%
+ECA,EST,Estonia,2008,EU-SILC,N,INC,0.6%,0.1%,,0.0%,,0.0%,0.6%
+SSA,ETH,Ethiopia,2021,HCES,N,CONS,38.6%,26.1%,38.1%,70.0%,85.6%,41.3%,65.5%
+SSA,ETH,Ethiopia,2015,HICES,N,CONS,33.0%,66.5%,31.2%,64.1%,95.9%,42.7%,73.8%
+SSA,ETH,Ethiopia,2010,HICES,N,CONS,37.4%,71.5%,38.0%,82.5%,95.6%,50.6%,82.6%
+ECA,FIN,Finland,2017,EU-SILC,N,INC,0.1%,1.5%,,0.0%,0.4%,0.4%,1.6%
+ECA,FIN,Finland,2022,EU-SILC,N,INC,0.1%,1.8%,,0.0%,,0.0%,1.8%
+ECA,FIN,Finland,2018,EU-SILC,N,INC,0.1%,1.0%,,0.0%,0.3%,0.3%,1.0%
+ECA,FIN,Finland,2010,EU-SILC,N,INC,0.1%,0.7%,,0.0%,0.7%,0.8%,0.8%
+ECA,FIN,Finland,2011,EU-SILC,N,INC,0.1%,0.6%,,0.0%,0.6%,0.7%,0.7%
+ECA,FIN,Finland,2013,EU-SILC,N,INC,0.1%,0.8%,,0.0%,0.6%,0.7%,0.8%
+ECA,FIN,Finland,2016,EU-SILC,N,INC,0.0%,1.4%,,0.0%,0.4%,0.5%,1.4%
+ECA,FIN,Finland,2008,EU-SILC,N,INC,0.1%,0.7%,,0.0%,,0.0%,0.8%
+ECA,FIN,Finland,2019,EU-SILC,N,INC,0.0%,0.9%,,0.0%,0.3%,0.3%,1.0%
+ECA,FIN,Finland,2015,EU-SILC,N,INC,0.1%,0.9%,,0.0%,0.5%,0.7%,0.9%
+ECA,FIN,Finland,2023,EU-SILC,N,INC,0.2%,1.6%,,0.0%,,0.0%,1.7%
+ECA,FIN,Finland,2012,EU-SILC,N,INC,0.1%,0.8%,,0.0%,0.6%,0.7%,0.8%
+ECA,FIN,Finland,2021,EU-SILC,N,INC,0.0%,1.5%,,0.0%,,0.0%,1.5%
+ECA,FIN,Finland,2009,EU-SILC,N,INC,0.1%,0.8%,,0.0%,,0.0%,0.8%
+ECA,FIN,Finland,2014,EU-SILC,N,INC,0.1%,0.9%,,0.0%,0.5%,0.8%,1.0%
+ECA,FIN,Finland,2020,EU-SILC,N,INC,0.0%,1.3%,,0.0%,,0.0%,1.4%
+EAP,FJI,Fiji,2013,HIES,N,CONS,1.6%,0.5%,1.4%,10.0%,3.2%,7.8%,1.7%
+EAP,FJI,Fiji,2019,HIES,N,CONS,4.7%,0.6%,1.9%,4.5%,5.1%,12.0%,4.9%
+ECA,FRA,France,2010,EU-SILC,N,INC,0.1%,0.6%,,0.0%,0.6%,0.6%,0.7%
+ECA,FRA,France,2017,EU-SILC,N,INC,0.0%,1.5%,,0.0%,0.5%,0.6%,1.5%
+ECA,FRA,France,2023,EU-SILC,N,INC,0.1%,1.2%,,0.0%,,0.0%,1.3%
+ECA,FRA,France,2022,EU-SILC,N,INC,0.1%,1.0%,,0.0%,0.8%,0.8%,1.1%
+ECA,FRA,France,2021,EU-SILC,N,INC,0.1%,1.4%,,0.0%,,0.0%,1.4%
+ECA,FRA,France,2011,EU-SILC,N,INC,0.0%,0.6%,,0.0%,0.5%,0.5%,0.6%
+ECA,FRA,France,2012,EU-SILC,N,INC,0.1%,0.5%,,0.0%,0.5%,0.5%,0.5%
+ECA,FRA,France,2014,EU-SILC,N,INC,0.0%,1.0%,,0.0%,0.5%,0.5%,1.1%
+ECA,FRA,France,2018,EU-SILC,N,INC,0.0%,1.6%,,0.0%,0.5%,0.5%,1.6%
+ECA,FRA,France,2020,EU-SILC,N,INC,0.1%,0.9%,,0.0%,,0.0%,1.0%
+ECA,FRA,France,2013,EU-SILC,N,INC,0.1%,1.0%,,0.0%,0.5%,0.5%,1.1%
+ECA,FRA,France,2019,EU-SILC,N,INC,0.1%,0.6%,,0.0%,0.7%,0.5%,0.6%
+ECA,FRA,France,2009,EU-SILC,N,INC,0.1%,0.5%,,0.0%,,0.0%,0.6%
+ECA,FRA,France,2016,EU-SILC,N,INC,0.1%,1.7%,,0.0%,0.6%,0.6%,1.8%
+ECA,FRA,France,2015,EU-SILC,N,INC,0.1%,1.1%,,0.0%,0.6%,0.6%,1.2%
+ECA,FRA,France,2008,EU-SILC,N,INC,0.0%,0.6%,,0.0%,,0.0%,0.6%
+EAP,FSM,"Micronesia, Fed. Sts.",2013,HIES,N,CONS,26.1%,5.6%,13.0%,23.6%,42.8%,5.2%,28.9%
+SSA,GAB,Gabon,2017,EGEP,N,CONS,3.8%,11.3%,7.9%,8.6%,68.2%,11.5%,9.3%
+ECA,GEO,Georgia,2010,HIS,N,CONS,23.6%,2.4%,3.1%,0.0%,8.1%,4.9%,23.7%
+ECA,GEO,Georgia,2015,HIS,N,CONS,10.6%,0.1%,0.9%,0.0%,6.7%,6.0%,10.6%
+ECA,GEO,Georgia,2013,HIS,N,CONS,14.9%,0.2%,0.9%,0.0%,6.4%,6.4%,14.9%
+ECA,GEO,Georgia,2020,HIS,N,CONS,12.0%,0.1%,1.2%,0.0%,9.5%,5.7%,12.0%
+ECA,GEO,Georgia,2023,HIS,N,CONS,5.8%,0.1%,0.6%,0.0%,12.5%,5.1%,5.9%
+ECA,GEO,Georgia,2017,HIS,N,CONS,11.1%,0.1%,0.9%,0.0%,8.9%,8.5%,11.1%
+ECA,GEO,Georgia,2018,HIS,N,CONS,11.0%,0.0%,1.1%,0.0%,9.0%,8.6%,11.0%
+ECA,GEO,Georgia,2021,HIS,N,CONS,10.8%,0.0%,1.1%,0.0%,8.9%,5.4%,10.8%
+ECA,GEO,Georgia,2022,HIS,N,CONS,7.7%,0.0%,0.7%,0.0%,9.9%,5.1%,7.8%
+ECA,GEO,Georgia,2011,HIS,N,CONS,21.6%,0.5%,2.3%,0.0%,6.3%,5.2%,21.7%
+ECA,GEO,Georgia,2019,HIS,N,CONS,9.7%,0.0%,0.7%,0.0%,10.0%,7.0%,9.7%
+ECA,GEO,Georgia,2014,HIS,N,CONS,12.0%,0.2%,0.9%,0.0%,5.7%,6.4%,12.0%
+ECA,GEO,Georgia,2012,HIS,N,CONS,18.8%,0.4%,,0.0%,6.4%,5.6%,19.1%
+ECA,GEO,Georgia,2024,HIS,N,CONS,4.2%,0.1%,0.6%,0.0%,14.5%,4.1%,4.2%
+ECA,GEO,Georgia,2016,HIS,N,CONS,10.5%,0.1%,1.0%,0.0%,6.7%,6.7%,10.5%
+SSA,GHA,Ghana,2012,GLSS-VI,N,CONS,41.8%,17.1%,8.6%,33.6%,43.1%,13.6%,46.3%
+SSA,GHA,Ghana,2016,GLSS-VII,N,CONS,39.0%,15.0%,9.0%,19.5%,79.9%,40.8%,44.1%
+SSA,GIN,Guinea,2018,EHCVM,N,CONS,11.7%,54.3%,25.0%,56.4%,71.1%,21.0%,46.1%
+SSA,GIN,Guinea,2012,ELEP,N,CONS,21.3%,53.7%,45.6%,74.9%,65.7%,31.2%,63.8%
+SSA,GMB,"Gambia, The",2020,IHS,N,CONS,22.0%,28.5%,40.2%,29.1%,53.4%,12.8%,39.0%
+SSA,GMB,"Gambia, The",2015,IHS,N,CONS,17.1%,29.9%,6.1%,8.0%,58.2%,8.2%,21.7%
+SSA,GNB,Guinea-Bissau,2010,ILAP-II,N,CONS,75.7%,43.9%,43.5%,93.9%,65.8%,36.4%,86.4%
+SSA,GNB,Guinea-Bissau,2021,EHCVM,N,CONS,39.9%,19.0%,31.1%,27.6%,60.4%,20.9%,48.3%
+SSA,GNB,Guinea-Bissau,2018,EHCVM,N,CONS,37.1%,39.4%,30.1%,42.1%,63.0%,21.6%,54.0%
+SSA,GNQ,Equatorial Guinea,2022,ENH2,N,CONS,8.8%,7.7%,3.0%,18.1%,37.1%,31.3%,20.0%
+ECA,GRC,Greece,2010,EU-SILC,N,INC,1.1%,2.3%,,0.0%,0.9%,1.3%,3.4%
+ECA,GRC,Greece,2022,EU-SILC,N,INC,0.6%,1.5%,,0.0%,0.3%,0.3%,2.1%
+ECA,GRC,Greece,2013,EU-SILC,N,INC,1.5%,2.6%,,0.0%,0.5%,0.7%,4.1%
+ECA,GRC,Greece,2017,EU-SILC,N,INC,1.1%,1.7%,,0.0%,0.3%,0.5%,2.8%
+ECA,GRC,Greece,2021,EU-SILC,N,INC,0.7%,1.4%,,0.0%,,0.0%,2.1%
+ECA,GRC,Greece,2019,EU-SILC,N,INC,1.0%,2.0%,,0.0%,0.3%,0.1%,3.0%
+ECA,GRC,Greece,2023,EU-SILC,N,INC,0.6%,1.3%,,0.0%,,0.0%,1.9%
+ECA,GRC,Greece,2008,EU-SILC,N,INC,0.4%,2.8%,,0.0%,,0.0%,3.2%
+ECA,GRC,Greece,2009,EU-SILC,N,INC,0.6%,2.7%,,0.0%,,0.0%,3.4%
+ECA,GRC,Greece,2011,EU-SILC,N,INC,1.5%,2.4%,,0.0%,0.5%,0.7%,3.8%
+ECA,GRC,Greece,2015,EU-SILC,N,INC,2.0%,2.2%,,0.0%,0.4%,0.4%,4.2%
+ECA,GRC,Greece,2012,EU-SILC,N,INC,2.1%,2.6%,,0.0%,0.7%,0.9%,4.7%
+ECA,GRC,Greece,2014,EU-SILC,N,INC,2.0%,2.2%,,0.0%,0.5%,0.5%,4.2%
+ECA,GRC,Greece,2020,EU-SILC,N,INC,1.1%,1.8%,,0.0%,,0.0%,2.8%
+ECA,GRC,Greece,2018,EU-SILC,N,INC,0.2%,1.8%,,0.0%,0.3%,0.5%,1.9%
+ECA,GRC,Greece,2016,EU-SILC,N,INC,1.4%,2.2%,,0.0%,0.3%,0.5%,3.5%
+LAC,GRD,Grenada,2018,SLCHB,N,CONS,0.8%,2.4%,0.2%,7.5%,10.8%,2.0%,1.1%
+LAC,GTM,Guatemala,2014,ENCOVI,N,INC,8.0%,24.8%,18.3%,16.5%,15.5%,5.8%,16.1%
+LAC,GTM,Guatemala,2023,ENCOVI,N,INC,9.7%,16.7%,12.1%,11.8%,11.2%,4.7%,13.7%
+LAC,HND,Honduras,2023,EPHPM,N,INC,17.0%,11.4%,11.2%,4.6%,10.9%,4.9%,19.8%
+LAC,HND,Honduras,2017,EPHPM,N,INC,19.3%,11.8%,10.6%,9.3%,16.2%,7.9%,22.1%
+LAC,HND,Honduras,2024,EPHPM,N,INC,15.7%,11.2%,10.2%,5.4%,11.4%,4.5%,18.4%
+LAC,HND,Honduras,2014,EPHPM,N,INC,20.6%,13.5%,14.3%,13.9%,19.1%,8.7%,25.4%
+LAC,HND,Honduras,2019,EPHPM,N,INC,18.7%,10.1%,10.0%,6.7%,11.2%,5.7%,20.3%
+LAC,HND,Honduras,2010,EPHPM,N,INC,19.6%,16.2%,12.7%,21.0%,10.6%,9.3%,23.8%
+LAC,HND,Honduras,2013,EPHPM,N,INC,20.8%,14.0%,16.4%,13.6%,9.7%,8.9%,24.2%
+LAC,HND,Honduras,2018,EPHPM,N,INC,19.8%,12.2%,12.1%,8.5%,15.2%,7.3%,22.7%
+LAC,HND,Honduras,2012,EPHPM,N,INC,24.0%,15.0%,13.2%,17.9%,11.4%,8.7%,27.7%
+LAC,HND,Honduras,2016,EPHPM,N,INC,19.8%,11.5%,10.3%,10.3%,16.2%,7.7%,22.8%
+LAC,HND,Honduras,2015,EPHPM,N,INC,19.9%,12.4%,12.0%,12.4%,18.7%,7.8%,23.7%
+LAC,HND,Honduras,2011,EPHPM,N,INC,20.1%,14.4%,13.7%,19.4%,10.6%,8.3%,24.8%
+ECA,HRV,Croatia,2019,EU-SILC,N,INC,0.4%,0.3%,,0.0%,1.4%,0.9%,0.6%
+ECA,HRV,Croatia,2018,EU-SILC,N,INC,0.5%,0.3%,,0.0%,1.1%,0.9%,0.7%
+ECA,HRV,Croatia,2021,EU-SILC,N,INC,0.3%,0.1%,,0.0%,,0.0%,0.5%
+ECA,HRV,Croatia,2015,EU-SILC,N,INC,0.7%,0.2%,,0.0%,1.7%,1.6%,0.9%
+ECA,HRV,Croatia,2020,EU-SILC,N,INC,0.4%,0.1%,,0.0%,,0.0%,0.6%
+ECA,HRV,Croatia,2023,EU-SILC,N,INC,0.3%,0.1%,,0.0%,,0.0%,0.4%
+ECA,HRV,Croatia,2016,EU-SILC,N,INC,0.9%,0.3%,,0.0%,1.6%,1.4%,1.1%
+ECA,HRV,Croatia,2013,EU-SILC,N,INC,1.2%,0.3%,,0.0%,1.9%,1.8%,1.5%
+ECA,HRV,Croatia,2010,EU-SILC,N,INC,1.4%,0.4%,,0.0%,1.7%,1.5%,1.8%
+ECA,HRV,Croatia,2012,EU-SILC,N,INC,1.1%,0.3%,,0.0%,1.7%,1.8%,1.3%
+ECA,HRV,Croatia,2011,EU-SILC,N,INC,1.0%,0.3%,,0.0%,2.5%,2.1%,1.2%
+ECA,HRV,Croatia,2017,EU-SILC,N,INC,0.6%,0.3%,,0.0%,1.3%,1.2%,0.9%
+ECA,HRV,Croatia,2022,EU-SILC,N,INC,0.4%,0.2%,,0.0%,,0.0%,0.5%
+ECA,HRV,Croatia,2014,EU-SILC,N,INC,1.2%,0.2%,,0.0%,1.9%,1.7%,1.4%
+ECA,HRV,Croatia,2009,EU-SILC,N,INC,1.0%,0.5%,,0.0%,,0.0%,1.5%
+LAC,HTI,Haiti,2012,ECVMAS,N,CONS,40.4%,23.1%,9.0%,64.3%,68.8%,33.5%,53.2%
+ECA,HUN,Hungary,2014,EU-SILC,N,INC,1.0%,0.0%,,0.0%,3.9%,3.6%,1.0%
+ECA,HUN,Hungary,2013,EU-SILC,N,INC,0.5%,0.0%,,0.0%,5.3%,4.3%,0.5%
+ECA,HUN,Hungary,2009,EU-SILC,N,INC,0.1%,0.0%,,0.0%,,0.0%,0.1%
+ECA,HUN,Hungary,2015,EU-SILC,N,INC,1.0%,0.1%,,0.0%,4.3%,4.1%,1.0%
+ECA,HUN,Hungary,2011,EU-SILC,N,INC,0.2%,0.0%,,0.0%,5.2%,4.4%,0.2%
+ECA,HUN,Hungary,2017,EU-SILC,N,INC,0.9%,0.0%,,0.0%,3.8%,3.6%,1.0%
+ECA,HUN,Hungary,2010,EU-SILC,N,INC,0.2%,0.0%,,0.0%,5.0%,4.3%,0.2%
+ECA,HUN,Hungary,2008,EU-SILC,N,INC,0.1%,0.0%,,0.0%,7.1%,4.2%,0.1%
+ECA,HUN,Hungary,2016,EU-SILC,N,INC,1.6%,0.0%,,0.0%,3.9%,3.5%,1.6%
+ECA,HUN,Hungary,2012,EU-SILC,N,INC,0.5%,0.0%,,0.0%,5.3%,4.3%,0.5%
+EAP,IDN,Indonesia,2012,SUSENAS,N,CONS,26.6%,5.9%,4.1%,4.6%,32.4%,13.2%,28.1%
+EAP,IDN,Indonesia,2015,SUSENAS,N,CONS,21.6%,5.9%,1.9%,2.5%,28.6%,10.3%,22.6%
+EAP,IDN,Indonesia,2019,SUSENAS,N,CONS,10.9%,4.3%,1.1%,1.1%,8.2%,8.0%,11.3%
+EAP,IDN,Indonesia,2020,SUSENAS,N,CONS,9.8%,3.7%,1.4%,1.0%,14.0%,7.4%,10.3%
+EAP,IDN,Indonesia,2023,SUSENAS,N,CONS,6.7%,2.9%,1.3%,0.6%,11.7%,5.5%,7.0%
+EAP,IDN,Indonesia,2017,SUSENAS,N,CONS,14.8%,4.3%,1.6%,1.9%,22.8%,9.3%,15.5%
+EAP,IDN,Indonesia,2010,SUSENAS,N,CONS,34.1%,8.0%,5.0%,8.4%,32.4%,14.0%,35.8%
+EAP,IDN,Indonesia,2009,SUSENAS,N,CONS,37.9%,8.3%,5.5%,6.2%,34.2%,15.3%,39.2%
+EAP,IDN,Indonesia,2022,SUSENAS,N,CONS,7.9%,3.0%,1.3%,0.6%,11.5%,6.0%,8.2%
+EAP,IDN,Indonesia,2016,SUSENAS,N,CONS,18.0%,5.0%,1.7%,2.4%,27.0%,10.7%,19.0%
+EAP,IDN,Indonesia,2021,SUSENAS,N,CONS,8.6%,3.8%,1.2%,0.8%,11.6%,6.5%,8.9%
+EAP,IDN,Indonesia,2018,SUSENAS,N,CONS,12.5%,5.0%,1.6%,1.5%,20.9%,8.9%,13.2%
+EAP,IDN,Indonesia,2024,SUSENAS,N,CONS,5.4%,2.5%,1.2%,0.5%,9.2%,4.9%,5.6%
+EAP,IDN,Indonesia,2025,SUSENAS,N,CONS,4.0%,2.7%,1.2%,0.4%,6.9%,4.2%,4.3%
+EAP,IDN,Indonesia,2013,SUSENAS,N,CONS,27.2%,5.8%,3.6%,3.7%,35.8%,12.2%,28.5%
+SAR,IND,India,2022,HCES,N,CONS,5.3%,13.8%,23.7%,1.0%,29.9%,11.2%,17.7%
+ECA,IRL,Ireland,2010,EU-SILC,N,INC,0.7%,2.1%,,0.0%,4.4%,5.5%,2.8%
+ECA,IRL,Ireland,2014,EU-SILC,N,INC,0.4%,0.6%,,0.0%,0.1%,0.2%,1.1%
+ECA,IRL,Ireland,2008,EU-SILC,N,INC,0.2%,1.8%,,0.0%,0.3%,0.6%,2.0%
+ECA,IRL,Ireland,2009,EU-SILC,N,INC,0.6%,1.7%,,0.0%,0.2%,0.9%,2.2%
+ECA,IRL,Ireland,2017,EU-SILC,N,INC,0.3%,0.4%,,0.0%,0.3%,0.1%,0.7%
+ECA,IRL,Ireland,2015,EU-SILC,N,INC,0.4%,0.8%,,0.0%,0.2%,0.3%,1.2%
+ECA,IRL,Ireland,2019,EU-SILC,N,INC,0.1%,0.3%,,0.0%,0.2%,0.1%,0.3%
+ECA,IRL,Ireland,2020,EU-SILC,N,INC,0.2%,0.3%,,0.0%,,,0.5%
+ECA,IRL,Ireland,2018,EU-SILC,N,INC,0.1%,0.7%,,0.0%,0.2%,0.2%,0.7%
+ECA,IRL,Ireland,2012,EU-SILC,N,INC,0.5%,1.4%,,0.0%,2.1%,1.6%,1.9%
+ECA,IRL,Ireland,2013,EU-SILC,N,INC,0.7%,0.8%,,0.0%,0.1%,0.3%,1.5%
+ECA,IRL,Ireland,2016,EU-SILC,N,INC,0.3%,0.6%,,0.0%,0.1%,0.2%,1.0%
+MNA,IRN,"Iran, Islamic Rep.",2023,HEIS,N,CONS,2.5%,4.4%,0.9%,0.0%,1.0%,1.0%,2.5%
+MNA,IRN,"Iran, Islamic Rep.",2014,HEIS,N,CONS,3.3%,4.4%,1.2%,0.0%,3.5%,2.0%,3.5%
+MNA,IRN,"Iran, Islamic Rep.",2012,HEIS,N,CONS,1.8%,,1.3%,0.1%,4.7%,1.8%,3.0%
+MNA,IRN,"Iran, Islamic Rep.",2021,HEIS,N,CONS,3.7%,4.0%,0.8%,0.0%,1.2%,1.2%,3.8%
+MNA,IRN,"Iran, Islamic Rep.",2011,HEIS,N,CONS,2.3%,,1.6%,0.1%,5.9%,2.4%,3.8%
+MNA,IRN,"Iran, Islamic Rep.",2017,HEIS,N,CONS,2.7%,4.4%,1.0%,0.0%,2.0%,1.6%,2.8%
+MNA,IRN,"Iran, Islamic Rep.",2016,HEIS,N,CONS,3.0%,4.6%,1.0%,0.0%,2.4%,1.6%,3.1%
+MNA,IRN,"Iran, Islamic Rep.",2020,HEIS,N,CONS,4.6%,3.9%,0.8%,0.0%,1.7%,1.4%,4.7%
+MNA,IRN,"Iran, Islamic Rep.",2019,HEIS,N,CONS,4.3%,4.1%,0.8%,0.0%,1.9%,1.6%,4.3%
+MNA,IRN,"Iran, Islamic Rep.",2018,HEIS,N,CONS,3.2%,4.3%,1.0%,0.0%,2.2%,1.8%,3.3%
+MNA,IRN,"Iran, Islamic Rep.",2015,HEIS,N,CONS,3.0%,4.6%,1.0%,0.0%,2.6%,1.6%,3.1%
+MNA,IRN,"Iran, Islamic Rep.",2022,HEIS,N,CONS,2.8%,4.2%,0.8%,0.0%,1.3%,1.3%,2.9%
+MNA,IRN,"Iran, Islamic Rep.",2013,HEIS,N,CONS,1.9%,,1.4%,0.1%,4.2%,2.4%,3.2%
+MNA,IRQ,Iraq,2012,IHSES,N,CONS,0.6%,13.6%,22.7%,0.1%,0.9%,10.0%,5.8%
+ECA,ISL,Iceland,2008,EU-SILC,N,INC,0.1%,0.0%,,0.0%,0.3%,0.1%,0.1%
+ECA,ISL,Iceland,2016,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.0%,0.0%,0.0%
+ECA,ISL,Iceland,2009,EU-SILC,N,INC,0.1%,0.1%,,0.0%,0.4%,0.1%,0.2%
+ECA,ISL,Iceland,2010,EU-SILC,N,INC,0.1%,0.0%,,0.0%,0.0%,0.1%,0.2%
+ECA,ISL,Iceland,2019,EU-SILC,N,INC,0.1%,0.0%,,0.0%,0.0%,0.0%,0.1%
+ECA,ISL,Iceland,2014,EU-SILC,N,INC,0.0%,0.2%,,0.0%,0.0%,0.1%,0.2%
+ECA,ISL,Iceland,2018,EU-SILC,N,INC,0.3%,0.0%,,0.0%,0.0%,0.3%,0.3%
+ECA,ISL,Iceland,2017,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.0%,0.2%,0.0%
+ECA,ISL,Iceland,2011,EU-SILC,N,INC,0.2%,0.0%,,0.0%,0.0%,0.1%,0.2%
+ECA,ISL,Iceland,2012,EU-SILC,N,INC,0.0%,0.1%,,0.0%,0.0%,0.1%,0.1%
+ECA,ISL,Iceland,2015,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.0%,0.2%,0.1%
+ECA,ISL,Iceland,2013,EU-SILC,N,INC,0.1%,0.1%,,0.0%,0.0%,0.1%,0.2%
+MNA,ISR,Israel,2016,HES-LIS,N,I,0.5%,0.6%,0.1%,0.0%,0.0%,,0.5%
+MNA,ISR,Israel,2018,HES-LIS,N,I,0.7%,0.6%,,0.0%,0.0%,,1.3%
+MNA,ISR,Israel,2012,HES-LIS,N,I,0.8%,1.0%,0.3%,0.0%,0.0%,,0.8%
+MNA,ISR,Israel,2015,HES-LIS,N,I,0.5%,0.7%,0.2%,0.0%,0.0%,,0.5%
+MNA,ISR,Israel,2019,HES-LIS,N,I,0.9%,0.5%,0.3%,0.0%,0.0%,,0.9%
+MNA,ISR,Israel,2022,HES-LIS,N,I,0.3%,0.4%,0.1%,0.0%,0.0%,,0.3%
+MNA,ISR,Israel,2021,HES-LIS,N,I,0.6%,0.6%,0.5%,0.0%,0.0%,,0.6%
+MNA,ISR,Israel,2013,HES-LIS,N,I,0.6%,0.8%,0.1%,0.0%,0.0%,,0.6%
+MNA,ISR,Israel,2017,HES-LIS,N,I,0.7%,0.7%,,0.0%,0.0%,,1.4%
+MNA,ISR,Israel,2010,HES-LIS,N,I,0.5%,1.3%,,0.0%,0.0%,,1.8%
+MNA,ISR,Israel,2014,HES-LIS,N,I,0.6%,0.8%,0.0%,0.0%,0.0%,,0.6%
+MNA,ISR,Israel,2020,HES-LIS,N,I,0.7%,0.4%,0.7%,0.0%,0.0%,,0.7%
+MNA,ISR,Israel,2011,HES-LIS,N,I,0.3%,1.1%,,0.0%,0.0%,,1.4%
+ECA,ITA,Italy,2022,EU-SILC,N,INC,0.7%,1.8%,,0.0%,0.9%,0.8%,2.4%
+ECA,ITA,Italy,2009,EU-SILC,N,INC,1.1%,1.6%,,0.0%,,0.0%,2.7%
+ECA,ITA,Italy,2016,EU-SILC,N,INC,1.8%,1.4%,,0.0%,0.6%,0.6%,3.1%
+ECA,ITA,Italy,2021,EU-SILC,N,INC,0.9%,1.6%,,0.0%,,0.0%,2.4%
+ECA,ITA,Italy,2012,EU-SILC,N,INC,1.4%,1.3%,,0.0%,1.1%,0.6%,2.7%
+ECA,ITA,Italy,2019,EU-SILC,N,INC,1.0%,1.4%,,0.0%,0.7%,0.7%,2.4%
+ECA,ITA,Italy,2020,EU-SILC,N,INC,0.9%,1.5%,,0.0%,,0.0%,2.3%
+ECA,ITA,Italy,2018,EU-SILC,N,INC,1.7%,1.3%,,0.0%,0.8%,0.7%,3.0%
+ECA,ITA,Italy,2014,EU-SILC,N,INC,1.4%,1.1%,,0.0%,0.6%,0.4%,2.5%
+ECA,ITA,Italy,2008,EU-SILC,N,INC,0.9%,1.6%,,0.0%,,0.0%,2.5%
+ECA,ITA,Italy,2013,EU-SILC,N,INC,1.6%,1.3%,,0.0%,0.8%,0.4%,2.9%
+ECA,ITA,Italy,2023,EU-SILC,N,INC,0.9%,1.4%,,0.0%,,0.0%,2.3%
+ECA,ITA,Italy,2017,EU-SILC,N,INC,1.5%,1.3%,,0.0%,0.6%,0.5%,2.9%
+ECA,ITA,Italy,2010,EU-SILC,N,INC,1.4%,2.1%,,0.0%,0.4%,0.5%,3.4%
+ECA,ITA,Italy,2015,EU-SILC,N,INC,2.1%,1.5%,,0.0%,0.4%,0.4%,3.6%
+ECA,ITA,Italy,2011,EU-SILC,N,INC,1.3%,1.6%,,0.0%,0.6%,0.5%,2.9%
+LAC,JAM,Jamaica,2018,JSLC,N,CONS,0.4%,1.1%,0.3%,2.7%,12.3%,5.4%,0.6%
+LAC,JAM,Jamaica,2021,JSLC,N,CONS,1.2%,1.2%,0.8%,2.8%,8.8%,4.9%,1.6%
+MNA,JOR,Jordan,2010,HEIS,N,CONS,0.1%,1.8%,3.0%,0.0%,0.0%,0.2%,0.3%
+EAP,JPN,Japan,2014,JHPS-KHPS-LIS,N,I,0.7%,0.0%,0.4%,0.0%,0.0%,,0.7%
+EAP,JPN,Japan,2010,JHPS-KHPS-LIS,N,I,0.7%,0.0%,4.1%,0.0%,0.0%,,0.8%
+EAP,JPN,Japan,2012,JHPS-KHPS-LIS,N,I,1.4%,0.0%,5.1%,0.0%,0.0%,,1.6%
+EAP,JPN,Japan,2015,JHPS-KHPS-LIS,N,I,0.4%,0.0%,0.4%,0.0%,0.0%,,0.4%
+EAP,JPN,Japan,2020,JHPS-KHPS-LIS,N,I,1.2%,0.3%,1.6%,0.0%,0.0%,,1.2%
+EAP,JPN,Japan,2011,JHPS-KHPS-LIS,N,I,0.5%,0.0%,6.1%,0.0%,0.0%,,0.7%
+EAP,JPN,Japan,2016,JHPS-KHPS-LIS,N,I,0.8%,0.1%,1.5%,0.0%,0.0%,,0.8%
+EAP,JPN,Japan,2018,JHPS-KHPS-LIS,N,I,1.0%,0.2%,1.3%,0.0%,0.0%,,1.0%
+EAP,JPN,Japan,2013,JHPS-KHPS-LIS,N,I,0.9%,0.0%,0.8%,0.0%,0.0%,,1.0%
+EAP,JPN,Japan,2019,JHPS-KHPS-LIS,N,I,1.3%,0.3%,1.7%,0.0%,0.0%,,1.3%
+EAP,JPN,Japan,2017,JHPS-KHPS-LIS,N,I,0.6%,0.1%,0.9%,0.0%,0.0%,,0.6%
+ECA,KAZ,Kazakhstan,2015,HBS,N,CONS,0.1%,0.0%,,0.0%,,,0.1%
+ECA,KAZ,Kazakhstan,2016,HBS,N,CONS,0.2%,0.0%,,0.0%,,,0.2%
+ECA,KAZ,Kazakhstan,2012,HBS,N,CONS,0.1%,0.0%,,0.0%,,,0.2%
+ECA,KAZ,Kazakhstan,2017,HBS,N,CONS,0.1%,0.0%,,0.0%,0.0%,1.4%,0.1%
+ECA,KAZ,Kazakhstan,2018,HBS,N,CONS,0.1%,0.0%,,0.0%,0.5%,0.7%,0.1%
+ECA,KAZ,Kazakhstan,2011,HBS,N,CONS,0.2%,0.0%,,0.0%,55.0%,,0.2%
+ECA,KAZ,Kazakhstan,2013,HBS,N,CONS,0.1%,0.0%,,0.0%,0.0%,0.4%,0.1%
+ECA,KAZ,Kazakhstan,2014,HBS,N,CONS,0.1%,0.0%,,0.0%,,,0.1%
+SSA,KEN,Kenya,2015,IHBS,N,CONS,37.7%,22.3%,6.1%,56.9%,69.0%,32.2%,50.4%
+SSA,KEN,Kenya,2021,KCHS,N,CONS,46.4%,3.6%,1.2%,24.5%,22.3%,36.1%,47.6%
+SSA,KEN,Kenya,2022,KCHS,N,CONS,45.5%,3.4%,1.4%,22.5%,23.8%,41.4%,47.3%
+SSA,KEN,Kenya,2020,KCHS,N,CONS,44.4%,3.6%,2.1%,29.8%,20.3%,38.5%,46.4%
+ECA,KGZ,Kyrgyz Republic,2021,KIHS,N,CONS,5.6%,0.0%,0.1%,0.0%,0.0%,4.1%,5.6%
+ECA,KGZ,Kyrgyz Republic,2013,KIHS,N,CONS,13.5%,0.2%,,1.4%,0.5%,10.7%,13.7%
+ECA,KGZ,Kyrgyz Republic,2019,KIHS,N,CONS,4.9%,0.0%,,14.7%,0.2%,7.8%,5.1%
+ECA,KGZ,Kyrgyz Republic,2010,KIHS,N,CONS,12.6%,0.1%,,0.3%,,,12.9%
+ECA,KGZ,Kyrgyz Republic,2022,KIHS,N,CONS,4.5%,0.0%,0.1%,0.0%,0.1%,3.4%,4.5%
+ECA,KGZ,Kyrgyz Republic,2016,KIHS,N,CONS,8.0%,0.1%,,0.3%,,,8.3%
+ECA,KGZ,Kyrgyz Republic,2024,KIHS,N,CONS,2.2%,0.0%,0.3%,0.0%,0.0%,2.9%,2.2%
+ECA,KGZ,Kyrgyz Republic,2011,KIHS,N,CONS,9.3%,0.1%,,1.4%,,,10.8%
+ECA,KGZ,Kyrgyz Republic,2020,KIHS,N,CONS,9.4%,0.0%,0.1%,0.0%,0.1%,4.6%,9.4%
+ECA,KGZ,Kyrgyz Republic,2015,KIHS,N,CONS,11.0%,0.2%,,0.3%,,,11.4%
+ECA,KGZ,Kyrgyz Republic,2018,KIHS,N,CONS,5.9%,0.0%,,1.8%,0.1%,8.9%,5.9%
+ECA,KGZ,Kyrgyz Republic,2012,KIHS,N,CONS,10.5%,0.1%,,10.5%,,,18.0%
+ECA,KGZ,Kyrgyz Republic,2017,KIHS,N,CONS,8.2%,0.1%,,0.0%,0.9%,13.4%,8.3%
+EAP,KIR,Kiribati,2019,HIES,N,CONS,6.1%,0.7%,6.0%,16.8%,59.8%,17.1%,9.7%
+EAP,KIR,Kiribati,2023,HIES,N,CONS,0.9%,0.2%,4.5%,3.3%,52.7%,9.1%,1.6%
+EAP,KOR,"Korea, Rep.",2018,SHFLC-LIS,N,I,0.2%,,,0.0%,0.0%,,0.2%
+EAP,KOR,"Korea, Rep.",2021,SHFLC-LIS,N,I,0.1%,,,0.0%,0.0%,,0.1%
+EAP,KOR,"Korea, Rep.",2020,SHFLC-LIS,N,I,0.1%,,,0.0%,0.0%,,0.1%
+EAP,KOR,"Korea, Rep.",2010,HIES-FHES-LIS,N,I,0.5%,0.0%,,0.0%,0.0%,,0.5%
+EAP,KOR,"Korea, Rep.",2014,HIES-FHES-LIS,N,I,0.4%,0.0%,,0.0%,0.0%,,0.4%
+EAP,KOR,"Korea, Rep.",2012,HIES-FHES-LIS,N,I,0.5%,0.0%,,0.0%,0.0%,,0.5%
+EAP,KOR,"Korea, Rep.",2017,SHFLC-LIS,N,I,0.2%,,,0.0%,0.0%,,0.2%
+EAP,KOR,"Korea, Rep.",2019,SHFLC-LIS,N,I,0.2%,,,0.0%,0.0%,,0.2%
+EAP,KOR,"Korea, Rep.",2016,SHFLC-LIS,N,I,0.2%,,,0.0%,0.0%,,0.2%
+EAP,LAO,Lao PDR,2018,LECS,N,CONS,15.7%,12.8%,5.7%,4.5%,22.5%,7.8%,18.5%
+EAP,LAO,Lao PDR,2012,LECS,N,CONS,21.7%,12.8%,5.7%,21.6%,31.9%,44.3%,27.4%
+EAP,LAO,Lao PDR,2024,LECS,N,CONS,7.1%,9.6%,8.7%,1.9%,11.0%,7.4%,10.3%
+MNA,LBN,Lebanon,2022,LHS,N,CONS,5.8%,9.0%,9.2%,8.9%,10.0%,3.5%,7.8%
+MNA,LBN,Lebanon,2011,HBS,N,CONS,0.1%,9.2%,2.3%,0.9%,30.7%,0.9%,0.8%
+SSA,LBR,Liberia,2014,HIES,N,CONS,31.7%,39.4%,,,53.4%,19.1%,56.4%
+SSA,LBR,Liberia,2016,HIES,N,CONS,33.6%,30.5%,54.1%,79.7%,61.8%,25.7%,59.2%
+LAC,LCA,St. Lucia,2015,SLCHBS,N,CONS,0.1%,2.5%,1.1%,3.9%,7.3%,0.6%,0.4%
+SAR,LKA,Sri Lanka,2019,HIES,N,CONS,2.7%,2.8%,3.5%,0.1%,3.0%,9.6%,2.8%
+SAR,LKA,Sri Lanka,2016,HIES,N,CONS,3.8%,3.8%,4.0%,2.5%,4.4%,11.6%,4.2%
+SAR,LKA,Sri Lanka,2012,HIES,N,CONS,6.4%,4.4%,4.3%,8.8%,5.7%,10.3%,7.2%
+SSA,LSO,Lesotho,2017,CMSHBS,N,CONS,41.9%,15.7%,4.8%,58.7%,55.1%,13.7%,47.7%
+ECA,LTU,Lithuania,2022,EU-SILC,N,INC,0.8%,0.1%,,0.0%,5.0%,5.4%,0.9%
+ECA,LTU,Lithuania,2013,EU-SILC,N,INC,1.2%,0.5%,,0.0%,12.5%,12.0%,1.7%
+ECA,LTU,Lithuania,2015,EU-SILC,N,INC,1.0%,0.4%,,0.0%,13.6%,13.0%,1.4%
+ECA,LTU,Lithuania,2008,EU-SILC,N,INC,1.8%,0.7%,,0.0%,,,2.5%
+ECA,LTU,Lithuania,2019,EU-SILC,N,INC,0.6%,0.4%,,0.0%,7.5%,7.2%,1.0%
+ECA,LTU,Lithuania,2009,EU-SILC,N,INC,2.7%,0.7%,,0.0%,,,3.4%
+ECA,LTU,Lithuania,2017,EU-SILC,N,INC,1.2%,0.2%,,0.0%,10.6%,9.9%,1.4%
+ECA,LTU,Lithuania,2020,EU-SILC,N,INC,0.5%,0.2%,,0.0%,,,0.7%
+ECA,LTU,Lithuania,2023,EU-SILC,N,INC,1.1%,0.2%,,0.0%,,,1.3%
+ECA,LTU,Lithuania,2012,EU-SILC,N,INC,1.1%,0.6%,,0.0%,13.6%,12.9%,1.6%
+ECA,LTU,Lithuania,2010,EU-SILC,N,INC,2.0%,0.7%,,0.0%,16.7%,16.1%,2.7%
+ECA,LTU,Lithuania,2014,EU-SILC,N,INC,1.7%,0.5%,,0.0%,12.3%,11.4%,2.2%
+ECA,LTU,Lithuania,2021,EU-SILC,N,INC,0.3%,0.1%,,0.0%,,,0.4%
+ECA,LTU,Lithuania,2011,EU-SILC,N,INC,0.9%,0.6%,,0.0%,15.7%,14.8%,1.5%
+ECA,LTU,Lithuania,2018,EU-SILC,N,INC,1.0%,0.4%,,0.0%,9.9%,9.5%,1.4%
+ECA,LTU,Lithuania,2016,EU-SILC,N,INC,1.5%,0.5%,,0.0%,12.0%,11.4%,1.9%
+ECA,LUX,Luxembourg,2016,EU-SILC,N,INC,0.1%,1.1%,,0.0%,0.1%,0.5%,1.2%
+ECA,LUX,Luxembourg,2014,EU-SILC,N,INC,0.2%,1.1%,,0.0%,0.0%,0.1%,1.2%
+ECA,LUX,Luxembourg,2013,EU-SILC,N,INC,0.1%,0.6%,,0.0%,0.1%,0.2%,0.7%
+ECA,LUX,Luxembourg,2009,EU-SILC,N,INC,0.0%,0.3%,,0.0%,0.5%,0.3%,0.3%
+ECA,LUX,Luxembourg,2018,EU-SILC,N,INC,0.3%,0.4%,,0.0%,0.1%,0.3%,0.7%
+ECA,LUX,Luxembourg,2015,EU-SILC,N,INC,0.3%,1.0%,,0.0%,0.5%,1.1%,1.3%
+ECA,LUX,Luxembourg,2023,EU-SILC,N,INC,0.1%,3.2%,,0.0%,,0.0%,3.3%
+ECA,LUX,Luxembourg,2008,EU-SILC,N,INC,0.0%,0.2%,,0.0%,0.8%,0.2%,0.2%
+ECA,LUX,Luxembourg,2022,EU-SILC,N,INC,0.1%,4.1%,,0.0%,,0.0%,4.2%
+ECA,LUX,Luxembourg,2019,EU-SILC,N,INC,0.1%,0.5%,,0.0%,0.1%,0.1%,0.6%
+ECA,LUX,Luxembourg,2011,EU-SILC,N,INC,0.1%,0.2%,,0.0%,0.7%,0.1%,0.4%
+ECA,LUX,Luxembourg,2010,EU-SILC,N,INC,0.0%,0.3%,,0.0%,0.1%,0.2%,0.3%
+ECA,LUX,Luxembourg,2012,EU-SILC,N,INC,0.0%,0.2%,,0.0%,0.1%,0.3%,0.3%
+ECA,LUX,Luxembourg,2017,EU-SILC,N,INC,0.3%,0.8%,,0.0%,0.0%,0.2%,1.0%
+ECA,LUX,Luxembourg,2021,EU-SILC,N,INC,0.1%,2.6%,,0.0%,,0.0%,2.7%
+ECA,LVA,Latvia,2008,EU-SILC,N,INC,1.6%,0.3%,,0.0%,,0.0%,1.8%
+ECA,LVA,Latvia,2014,EU-SILC,N,INC,1.1%,0.3%,,0.0%,13.8%,15.4%,1.4%
+ECA,LVA,Latvia,2016,EU-SILC,N,INC,1.0%,0.2%,,0.0%,10.8%,12.1%,1.2%
+ECA,LVA,Latvia,2015,EU-SILC,N,INC,1.0%,0.3%,,0.0%,12.8%,14.1%,1.3%
+ECA,LVA,Latvia,2010,EU-SILC,N,INC,2.6%,0.2%,,0.0%,16.4%,18.4%,2.8%
+ECA,LVA,Latvia,2020,EU-SILC,N,INC,0.5%,0.1%,,0.0%,,0.0%,0.6%
+ECA,LVA,Latvia,2017,EU-SILC,N,INC,1.0%,0.1%,,0.0%,10.0%,11.9%,1.1%
+ECA,LVA,Latvia,2019,EU-SILC,N,INC,0.3%,0.1%,,0.0%,7.9%,8.9%,0.4%
+ECA,LVA,Latvia,2011,EU-SILC,N,INC,1.7%,0.2%,,0.0%,16.1%,18.4%,1.8%
+ECA,LVA,Latvia,2023,EU-SILC,N,INC,0.4%,0.3%,,0.0%,,0.0%,0.7%
+ECA,LVA,Latvia,2022,EU-SILC,N,INC,0.4%,0.8%,,0.0%,5.9%,6.8%,1.3%
+ECA,LVA,Latvia,2009,EU-SILC,N,INC,2.6%,0.2%,,0.0%,,0.0%,2.8%
+ECA,LVA,Latvia,2018,EU-SILC,N,INC,0.6%,0.2%,,0.0%,8.8%,10.1%,0.8%
+ECA,LVA,Latvia,2012,EU-SILC,N,INC,1.4%,0.4%,,0.0%,15.1%,17.0%,1.8%
+ECA,LVA,Latvia,2013,EU-SILC,N,INC,1.5%,0.8%,,0.0%,14.7%,16.1%,2.3%
+ECA,LVA,Latvia,2021,EU-SILC,N,INC,0.5%,0.1%,,0.0%,,0.0%,0.6%
+MNA,MAR,Morocco,2013,ENCDM,N,CONS,3.7%,12.6%,6.8%,2.4%,12.9%,8.7%,7.6%
+ECA,MDA,Moldova,2023,HBS,N,CONS,0.1%,0.0%,0.4%,0.2%,15.0%,9.3%,0.2%
+ECA,MDA,Moldova,2022,HBS,N,CONS,0.0%,0.1%,,0.0%,18.5%,11.5%,0.1%
+ECA,MDA,Moldova,2018,HBS,N,CONS,0.0%,0.1%,0.4%,0.0%,26.7%,17.2%,0.3%
+ECA,MDA,Moldova,2010,HBS,N,CONS,0.8%,0.5%,0.4%,0.1%,48.1%,36.5%,1.3%
+ECA,MDA,Moldova,2019,HBS,N,CONS,0.0%,0.1%,0.5%,0.0%,25.5%,16.9%,0.2%
+ECA,MDA,Moldova,2020,HBS,N,CONS,0.0%,0.0%,0.5%,0.0%,22.4%,14.7%,0.1%
+ECA,MDA,Moldova,2021,HBS,N,CONS,0.2%,0.1%,0.5%,0.0%,19.6%,13.6%,0.3%
+ECA,MDA,Moldova,2017,HBS,N,CONS,0.1%,0.1%,0.4%,0.0%,29.6%,18.7%,0.3%
+SSA,MDG,Madagascar,2012,ENSOMD,N,CONS,67.3%,68.3%,34.7%,13.0%,76.9%,59.9%,73.9%
+SSA,MDG,Madagascar,2021,EPM,N,CONS,69.2%,44.9%,22.6%,60.8%,80.6%,58.5%,79.1%
+SAR,MDV,Maldives,2016,HIES,N,CONS,0.1%,2.2%,1.5%,0.0%,0.2%,36.0%,0.1%
+SAR,MDV,Maldives,2019,HIES,N,CONS,0.0%,0.0%,1.9%,1.9%,4.8%,0.0%,0.0%
+SAR,MDV,Maldives,2009,HIES,N,CONS,13.1%,6.4%,1.9%,0.0%,,,13.1%
+LAC,MEX,Mexico,2020,ENIGHNS,N,INC,4.3%,3.8%,2.5%,0.2%,11.3%,3.9%,4.6%
+LAC,MEX,Mexico,2018,ENIGHNS,N,INC,3.9%,4.3%,2.5%,0.4%,13.3%,4.2%,4.4%
+LAC,MEX,Mexico,2024,ENIGHNS,N,INC,1.6%,3.2%,2.7%,0.2%,9.3%,1.6%,1.9%
+LAC,MEX,Mexico,2014,ENIGH,N,INC,7.2%,5.5%,2.5%,0.7%,15.0%,4.9%,7.7%
+LAC,MEX,Mexico,2016,ENIGHNS,N,INC,4.4%,4.5%,2.4%,0.4%,13.6%,4.7%,5.0%
+LAC,MEX,Mexico,2022,ENIGHNS,N,INC,2.3%,3.7%,2.7%,0.3%,10.7%,4.4%,2.8%
+LAC,MEX,Mexico,2012,ENIGH,N,INC,7.3%,6.1%,2.8%,0.8%,16.8%,7.4%,8.2%
+LAC,MEX,Mexico,2010,ENIGH,N,INC,8.4%,6.7%,3.6%,0.8%,17.4%,5.4%,9.3%
+EAP,MHL,Marshall Islands,2019,HIES,N,CONS,2.1%,0.2%,6.7%,1.1%,29.0%,1.7%,2.3%
+ECA,MKD,North Macedonia,2012,SILC-C,N,INC,9.1%,0.7%,,0.0%,,,9.6%
+ECA,MKD,North Macedonia,2013,SILC-C,N,INC,7.4%,0.5%,,0.0%,,,7.7%
+ECA,MKD,North Macedonia,2014,SILC-C,N,INC,6.4%,0.3%,,0.0%,6.4%,,6.7%
+ECA,MKD,North Macedonia,2019,SILC-C,N,INC,3.9%,0.4%,,0.0%,4.5%,,4.3%
+ECA,MKD,North Macedonia,2011,SILC-C,N,INC,10.9%,0.7%,,0.0%,,,11.4%
+ECA,MKD,North Macedonia,2010,SILC-C,N,INC,12.8%,0.8%,,0.0%,,,13.4%
+ECA,MKD,North Macedonia,2016,SILC-C,N,INC,5.7%,0.4%,,0.0%,5.2%,,6.0%
+ECA,MKD,North Macedonia,2015,SILC-C,N,INC,7.0%,0.5%,,0.0%,6.6%,,7.4%
+ECA,MKD,North Macedonia,2009,SILC-C,N,INC,12.1%,0.8%,,0.0%,13.1%,,12.7%
+ECA,MKD,North Macedonia,2017,SILC-C,N,INC,5.6%,0.3%,,0.0%,5.3%,,5.9%
+ECA,MKD,North Macedonia,2018,SILC-C,N,INC,4.3%,0.4%,,0.0%,5.1%,,4.6%
+SSA,MLI,Mali,2018,EHCVM,N,CONS,29.4%,64.6%,28.2%,23.9%,51.9%,23.8%,49.1%
+SSA,MLI,Mali,2021,EHCVM,N,CONS,36.1%,62.2%,45.8%,16.3%,48.4%,18.9%,56.1%
+MNA,MLT,Malta,2015,EU-SILC,N,INC,0.1%,0.5%,,0.0%,0.0%,0.1%,0.6%
+MNA,MLT,Malta,2021,EU-SILC,N,INC,0.1%,0.0%,,0.0%,,0.0%,0.2%
+MNA,MLT,Malta,2019,EU-SILC,N,INC,0.3%,0.1%,,0.0%,0.1%,0.0%,0.4%
+MNA,MLT,Malta,2014,EU-SILC,N,INC,0.0%,0.6%,,0.0%,0.0%,0.2%,0.6%
+MNA,MLT,Malta,2011,EU-SILC,N,INC,0.2%,0.6%,,0.0%,0.1%,0.3%,0.8%
+MNA,MLT,Malta,2013,EU-SILC,N,INC,0.0%,0.5%,,0.0%,0.1%,0.3%,0.6%
+MNA,MLT,Malta,2017,EU-SILC,N,INC,0.2%,0.2%,,0.0%,0.1%,0.1%,0.4%
+MNA,MLT,Malta,2009,EU-SILC,N,INC,0.5%,0.6%,,0.0%,,0.0%,1.0%
+MNA,MLT,Malta,2016,EU-SILC,N,INC,0.1%,0.4%,,0.0%,0.0%,0.1%,0.5%
+MNA,MLT,Malta,2012,EU-SILC,N,INC,0.2%,0.5%,,0.0%,0.2%,0.3%,0.7%
+MNA,MLT,Malta,2018,EU-SILC,N,INC,0.2%,0.1%,,0.0%,0.1%,0.1%,0.3%
+MNA,MLT,Malta,2020,EU-SILC,N,INC,0.4%,0.0%,,0.0%,,0.0%,0.4%
+MNA,MLT,Malta,2022,EU-SILC,N,INC,0.1%,0.1%,,0.0%,0.0%,0.0%,0.2%
+MNA,MLT,Malta,2023,EU-SILC,N,INC,0.4%,0.1%,,0.0%,,0.0%,0.5%
+MNA,MLT,Malta,2008,EU-SILC,N,INC,0.2%,0.8%,,0.0%,,0.0%,1.0%
+MNA,MLT,Malta,2010,EU-SILC,N,INC,0.3%,0.5%,,0.0%,0.1%,0.3%,0.8%
+EAP,MMR,Myanmar,2015,MPLCS,N,CONS,18.2%,12.7%,13.7%,35.3%,37.7%,29.4%,28.2%
+EAP,MMR,Myanmar,2017,MLCS,N,CONS,10.3%,10.8%,6.8%,20.8%,27.7%,20.6%,16.2%
+ECA,MNE,Montenegro,2014,HBS,N,CONS,0.0%,0.1%,,1.4%,2.5%,1.2%,1.2%
+EAP,MNG,Mongolia,2012,HSES,N,CONS,1.1%,0.8%,3.3%,0.7%,26.7%,21.3%,2.6%
+EAP,MNG,Mongolia,2016,HSES,N,CONS,1.9%,0.8%,3.2%,0.3%,9.6%,12.8%,2.7%
+EAP,MNG,Mongolia,2010,HSES,N,CONS,3.5%,0.4%,3.8%,1.9%,44.7%,23.6%,6.0%
+EAP,MNG,Mongolia,2018,HSES,N,CONS,1.7%,0.9%,3.2%,0.2%,10.4%,13.0%,2.3%
+EAP,MNG,Mongolia,2022,HSES,N,CONS,0.4%,1.1%,4.1%,0.1%,43.7%,8.9%,1.3%
+EAP,MNG,Mongolia,2011,HSES,N,CONS,2.2%,0.9%,3.7%,1.1%,47.6%,25.7%,4.7%
+EAP,MNG,Mongolia,2014,HSES,N,CONS,0.8%,1.1%,3.1%,0.3%,16.2%,18.1%,2.0%
+SSA,MOZ,Mozambique,2022,IOF,N,CONS,81.4%,51.1%,7.8%,64.2%,77.2%,38.7%,85.0%
+SSA,MOZ,Mozambique,2019,IOF,N,CONS,81.6%,53.8%,6.8%,67.8%,71.7%,49.1%,85.5%
+SSA,MOZ,Mozambique,2014,IOF,N,CONS,74.4%,54.7%,33.3%,14.6%,71.3%,41.1%,79.5%
+SSA,MRT,Mauritania,2014,EPCV,N,CONS,11.7%,54.3%,8.3%,54.1%,49.3%,38.6%,47.2%
+SSA,MRT,Mauritania,2019,EPCV,N,CONS,10.2%,50.6%,33.9%,19.8%,55.8%,37.7%,42.7%
+SSA,MUS,Mauritius,2017,HBS,N,CONS,0.5%,7.1%,0.2%,0.2%,,,0.7%
+SSA,MWI,Malawi,2016,IHS-IV,N,CONS,71.7%,56.0%,3.1%,6.7%,48.1%,12.9%,76.7%
+SSA,MWI,Malawi,2010,IHS-III,N,CONS,72.9%,47.7%,3.1%,5.1%,26.4%,19.4%,76.4%
+SSA,MWI,Malawi,2019,IHS-V,N,CONS,75.4%,52.3%,3.7%,11.1%,63.5%,14.1%,80.6%
+EAP,MYS,Malaysia,2015,HIS,N,INC,0.1%,3.4%,0.8%,0.1%,0.4%,1.6%,0.2%
+EAP,MYS,Malaysia,2011,HIS,N,INC,0.4%,2.7%,2.6%,0.2%,0.9%,2.7%,0.6%
+EAP,MYS,Malaysia,2021,HIS,N,INC,0.0%,1.3%,0.6%,0.0%,,3.7%,0.3%
+EAP,MYS,Malaysia,2018,HIESBA,N,INC,0.0%,1.2%,0.7%,0.0%,0.5%,1.4%,0.1%
+SSA,NAM,Namibia,2015,NHIES,N,CONS,22.8%,10.7%,6.1%,53.8%,68.3%,9.2%,32.8%
+SSA,NER,Niger,2018,EHCVM,N,CONS,59.0%,72.4%,42.6%,78.7%,85.2%,37.5%,79.7%
+SSA,NER,Niger,2021,EHCVM,N,CONS,60.5%,67.1%,43.8%,74.3%,83.4%,33.7%,78.6%
+SSA,NGA,Nigeria,2018,LSS,N,CONS,34.2%,17.6%,9.0%,39.4%,45.1%,32.6%,42.1%
+SSA,NGA,Nigeria,2022,LSS,N,CONS,41.8%,19.4%,7.0%,41.5%,34.0%,21.5%,47.0%
+LAC,NIC,Nicaragua,2014,EMNV,N,INC,6.6%,14.1%,8.1%,20.0%,42.7%,12.5%,17.5%
+ECA,NLD,Netherlands,2012,EU-SILC,N,INC,0.1%,0.4%,,0.0%,0.0%,0.0%,0.5%
+ECA,NLD,Netherlands,2020,EU-SILC,N,INC,0.0%,1.7%,,0.0%,,0.0%,1.7%
+ECA,NLD,Netherlands,2014,EU-SILC,N,INC,0.1%,0.5%,,0.0%,0.0%,0.1%,0.6%
+ECA,NLD,Netherlands,2016,EU-SILC,N,INC,0.1%,1.2%,,0.0%,0.1%,0.1%,1.2%
+ECA,NLD,Netherlands,2010,EU-SILC,N,INC,0.0%,0.5%,,0.0%,0.0%,0.0%,0.6%
+ECA,NLD,Netherlands,2009,EU-SILC,N,INC,0.2%,0.5%,,0.0%,,0.0%,0.7%
+ECA,NLD,Netherlands,2011,EU-SILC,N,INC,0.1%,0.5%,,0.0%,0.0%,0.1%,0.6%
+ECA,NLD,Netherlands,2008,EU-SILC,N,INC,0.2%,0.2%,,0.0%,,0.0%,0.4%
+ECA,NLD,Netherlands,2017,EU-SILC,N,INC,0.2%,1.1%,,0.0%,0.0%,0.1%,1.3%
+ECA,NLD,Netherlands,2013,EU-SILC,N,INC,0.1%,0.6%,,0.0%,0.0%,0.0%,0.7%
+ECA,NLD,Netherlands,2015,EU-SILC,N,INC,0.1%,1.2%,,0.0%,0.1%,0.1%,1.3%
+ECA,NLD,Netherlands,2019,EU-SILC,N,INC,0.1%,1.6%,,0.0%,0.0%,0.1%,1.7%
+ECA,NLD,Netherlands,2018,EU-SILC,N,INC,0.1%,1.2%,,0.0%,0.0%,0.1%,1.3%
+ECA,NLD,Netherlands,2021,EU-SILC,N,INC,0.1%,1.5%,,0.0%,,0.0%,1.6%
+ECA,NOR,Norway,2011,EU-SILC,N,INC,0.1%,0.6%,,0.0%,0.0%,0.2%,0.7%
+ECA,NOR,Norway,2008,EU-SILC,N,INC,0.2%,2.0%,,0.0%,0.1%,0.1%,2.1%
+ECA,NOR,Norway,2014,EU-SILC,N,INC,0.1%,1.2%,,0.0%,0.0%,0.3%,1.3%
+ECA,NOR,Norway,2018,EU-SILC,N,INC,0.3%,2.1%,,0.0%,0.0%,0.4%,2.4%
+ECA,NOR,Norway,2010,EU-SILC,N,INC,0.2%,0.6%,,0.0%,0.3%,0.4%,0.8%
+ECA,NOR,Norway,2017,EU-SILC,N,INC,0.3%,2.1%,,0.0%,0.0%,0.3%,2.3%
+ECA,NOR,Norway,2021,EU-SILC,N,INC,0.2%,0.7%,,0.0%,,0.0%,0.9%
+ECA,NOR,Norway,2013,EU-SILC,N,INC,0.2%,0.8%,,0.0%,0.0%,0.2%,0.9%
+ECA,NOR,Norway,2019,EU-SILC,N,INC,0.2%,1.7%,,0.0%,0.0%,0.5%,1.8%
+ECA,NOR,Norway,2015,EU-SILC,N,INC,0.2%,1.4%,,0.0%,0.0%,0.4%,1.6%
+ECA,NOR,Norway,2020,EU-SILC,N,INC,0.3%,0.1%,,0.0%,,0.0%,0.4%
+ECA,NOR,Norway,2022,EU-SILC,N,INC,0.3%,0.1%,,0.0%,,0.0%,0.4%
+ECA,NOR,Norway,2009,EU-SILC,N,INC,0.1%,1.3%,,0.0%,0.2%,0.1%,1.4%
+ECA,NOR,Norway,2012,EU-SILC,N,INC,0.1%,0.7%,,0.0%,0.0%,0.4%,0.9%
+ECA,NOR,Norway,2016,EU-SILC,N,INC,0.3%,1.8%,,0.0%,0.0%,0.4%,2.1%
+SAR,NPL,Nepal,2022,LSS-IV,N,CONS,2.4%,13.4%,3.3%,5.9%,14.1%,9.7%,4.4%
+SAR,NPL,Nepal,2010,LSS-III,N,CONS,22.1%,28.6%,9.5%,31.5%,46.7%,12.8%,35.5%
+EAP,NRU,Nauru,2012,HIES,N,CONS,9.7%,1.6%,5.7%,0.2%,21.7%,2.7%,10.1%
+MNA,PAK,Pakistan,2015,HIES,N,CONS,16.9%,22.3%,30.7%,10.1%,28.0%,7.7%,26.0%
+MNA,PAK,Pakistan,2018,HIES,N,CONS,16.5%,21.1%,28.8%,9.3%,24.8%,6.5%,24.4%
+MNA,PAK,Pakistan,2024,HIES,N,CONS,23.0%,14.4%,26.8%,4.2%,33.1%,3.4%,27.1%
+MNA,PAK,Pakistan,2011,HIES,N,CONS,25.9%,21.7%,30.9%,8.9%,34.3%,9.4%,33.1%
+MNA,PAK,Pakistan,2010,HIES,N,CONS,26.7%,21.7%,30.7%,8.4%,49.5%,11.6%,35.4%
+MNA,PAK,Pakistan,2013,HIES,N,CONS,21.2%,22.8%,31.6%,8.1%,35.1%,7.9%,29.5%
+LAC,PAN,Panama,2021,EH,N,INC,3.3%,2.4%,1.6%,4.8%,6.2%,4.5%,4.3%
+LAC,PER,Peru,2019,ENAHO,N,INC,5.4%,5.4%,0.8%,4.1%,12.1%,6.2%,6.8%
+LAC,PER,Peru,2017,ENAHO,N,INC,7.3%,5.7%,0.7%,4.9%,14.0%,8.0%,8.9%
+LAC,PER,Peru,2010,ENAHO,N,INC,11.2%,5.9%,1.6%,12.2%,11.9%,17.7%,14.1%
+LAC,PER,Peru,2018,ENAHO,N,INC,6.1%,5.7%,0.6%,4.5%,12.1%,6.8%,7.4%
+LAC,PER,Peru,2020,ENAHO,N,INC,10.3%,4.8%,1.2%,3.7%,11.5%,5.5%,11.3%
+LAC,PER,Peru,2016,ENAHO,N,INC,7.5%,5.7%,1.0%,5.5%,14.3%,8.2%,9.1%
+LAC,PER,Peru,2022,ENAHO,N,INC,4.8%,5.1%,0.7%,3.8%,13.0%,5.5%,6.0%
+LAC,PER,Peru,2011,ENAHO,N,INC,10.3%,5.9%,1.5%,10.4%,10.7%,17.8%,13.1%
+LAC,PER,Peru,2015,ENAHO,N,INC,8.0%,5.9%,1.1%,5.8%,14.3%,9.8%,9.7%
+LAC,PER,Peru,2023,ENAHO,N,INC,5.9%,4.9%,0.5%,3.8%,13.4%,5.4%,6.9%
+LAC,PER,Peru,2021,ENAHO,N,INC,5.2%,5.4%,1.2%,4.1%,12.2%,5.3%,6.4%
+LAC,PER,Peru,2013,ENAHO,N,INC,8.6%,5.6%,1.3%,7.7%,14.5%,12.3%,10.9%
+LAC,PER,Peru,2014,ENAHO,N,INC,8.0%,5.8%,1.1%,6.8%,15.1%,10.0%,10.0%
+LAC,PER,Peru,2012,ENAHO,N,INC,9.5%,5.8%,1.3%,8.8%,15.0%,13.5%,12.1%
+EAP,PHL,Philippines,2015,FIES,N,INC,14.6%,4.5%,4.3%,9.1%,17.3%,9.7%,16.2%
+EAP,PHL,Philippines,2021,FIES,N,INC,8.1%,3.3%,3.7%,3.8%,14.4%,4.1%,8.9%
+EAP,PHL,Philippines,2023,FIES,N,INC,5.3%,3.2%,2.8%,3.1%,10.8%,4.4%,6.2%
+EAP,PHL,Philippines,2012,FIES,N,INC,21.3%,5.0%,6.0%,11.4%,18.7%,11.3%,22.9%
+EAP,PHL,Philippines,2018,FIES,N,INC,8.3%,3.8%,4.3%,6.7%,8.0%,6.2%,9.3%
+EAP,PNG,Papua New Guinea,2009,HIES,N,CONS,52.2%,13.2%,9.0%,82.1%,79.8%,57.4%,75.4%
+ECA,POL,Poland,2010,HBS,N,CONS,0.1%,0.2%,3.0%,0.0%,4.1%,0.6%,0.1%
+ECA,POL,Poland,2019,HBS,N,CONS,0.0%,0.0%,0.4%,0.0%,1.0%,0.1%,0.0%
+ECA,POL,Poland,2014,HBS,N,CONS,0.0%,1.3%,3.1%,0.0%,,,0.1%
+ECA,POL,Poland,2015,HBS,N,CONS,0.0%,0.0%,2.6%,0.0%,2.2%,0.6%,0.1%
+ECA,POL,Poland,2013,HBS,N,CONS,0.0%,0.1%,2.9%,0.0%,,,0.0%
+ECA,POL,Poland,2011,HBS,N,CONS,0.1%,0.3%,0.0%,0.0%,,,0.1%
+ECA,POL,Poland,2016,HBS,N,CONS,0.0%,0.1%,3.0%,0.0%,2.7%,0.4%,0.0%
+ECA,PRT,Portugal,2013,EU-SILC,N,INC,1.0%,3.6%,,0.0%,1.0%,1.3%,4.6%
+ECA,PRT,Portugal,2015,EU-SILC,N,INC,0.7%,2.7%,,0.0%,1.1%,1.3%,3.5%
+ECA,PRT,Portugal,2019,EU-SILC,N,INC,0.2%,1.5%,,0.0%,0.6%,0.6%,1.7%
+ECA,PRT,Portugal,2012,EU-SILC,N,INC,0.9%,3.6%,,0.0%,0.9%,1.1%,4.5%
+ECA,PRT,Portugal,2022,EU-SILC,N,INC,0.2%,1.4%,,0.0%,0.4%,0.4%,1.6%
+ECA,PRT,Portugal,2023,EU-SILC,N,INC,0.4%,1.5%,,0.0%,,0.0%,1.9%
+ECA,PRT,Portugal,2018,EU-SILC,N,INC,0.4%,2.3%,,0.0%,0.7%,0.8%,2.6%
+ECA,PRT,Portugal,2016,EU-SILC,N,INC,0.4%,2.6%,,0.0%,1.0%,1.2%,3.0%
+ECA,PRT,Portugal,2010,EU-SILC,N,INC,0.2%,3.9%,,0.0%,1.2%,1.3%,4.2%
+ECA,PRT,Portugal,2009,EU-SILC,N,INC,0.2%,3.8%,,0.0%,,0.0%,4.0%
+ECA,PRT,Portugal,2011,EU-SILC,N,INC,0.6%,4.2%,,0.0%,0.9%,1.1%,4.8%
+ECA,PRT,Portugal,2017,EU-SILC,N,INC,0.4%,2.4%,,0.0%,0.8%,0.9%,2.9%
+ECA,PRT,Portugal,2021,EU-SILC,N,INC,0.3%,1.3%,,0.0%,,0.0%,1.6%
+ECA,PRT,Portugal,2014,EU-SILC,N,INC,0.8%,3.3%,,0.0%,1.0%,1.5%,4.0%
+ECA,PRT,Portugal,2008,EU-SILC,N,INC,0.3%,4.1%,,0.0%,,0.0%,4.5%
+ECA,PRT,Portugal,2020,EU-SILC,N,INC,0.6%,1.5%,,0.0%,,0.0%,2.0%
+LAC,PRY,Paraguay,2010,EPH,N,INC,9.4%,9.1%,4.6%,2.5%,29.4%,6.5%,11.7%
+LAC,PRY,Paraguay,2017,EPH,N,INC,2.4%,6.0%,2.3%,0.5%,15.5%,2.4%,3.3%
+LAC,PRY,Paraguay,2013,EPH,N,INC,4.1%,6.8%,2.8%,0.6%,20.4%,3.8%,5.4%
+LAC,PRY,Paraguay,2018,EPH,N,INC,3.1%,6.3%,2.7%,0.3%,16.0%,2.8%,4.0%
+LAC,PRY,Paraguay,2016,EPH,N,INC,4.2%,6.8%,3.0%,0.7%,19.4%,2.9%,5.4%
+LAC,PRY,Paraguay,2014,EPH,N,INC,4.3%,7.7%,3.1%,0.9%,20.1%,4.0%,6.0%
+LAC,PRY,Paraguay,2021,EPH,N,INC,1.9%,4.4%,2.0%,0.1%,9.8%,1.1%,2.5%
+LAC,PRY,Paraguay,2022,EPHC,N,INC,3.2%,5.4%,1.6%,0.2%,9.9%,1.3%,3.7%
+LAC,PRY,Paraguay,2020,EPH,N,INC,2.6%,4.9%,2.0%,0.3%,11.5%,1.6%,3.2%
+LAC,PRY,Paraguay,2012,EPH,N,INC,6.4%,8.1%,3.4%,1.6%,24.0%,5.6%,8.4%
+LAC,PRY,Paraguay,2011,EPH,N,INC,8.9%,7.9%,4.4%,1.7%,21.8%,4.5%,10.3%
+LAC,PRY,Paraguay,2015,EPH,N,INC,4.2%,6.0%,2.7%,0.5%,18.6%,3.2%,5.2%
+LAC,PRY,Paraguay,2019,EPH,N,INC,2.4%,6.2%,1.9%,0.3%,13.3%,2.1%,3.2%
+LAC,PRY,Paraguay,2024,EPHC,N,INC,2.1%,4.7%,1.3%,0.1%,7.2%,0.9%,2.3%
+LAC,PRY,Paraguay,2023,EPHC,N,INC,2.4%,5.1%,1.1%,0.1%,8.4%,0.9%,2.8%
+MNA,PSE,West Bank and Gaza,2023,PECS,N,CONS,1.9%,1.5%,6.3%,0.6%,0.5%,9.0%,2.0%
+MNA,PSE,West Bank and Gaza,2016,PECS,N,CONS,1.4%,1.2%,5.8%,0.0%,0.1%,3.2%,1.5%
+MNA,PSE,West Bank and Gaza,2010,PECS,N,CONS,0.6%,3.8%,5.1%,0.4%,,,1.3%
+MNA,PSE,West Bank and Gaza,2011,PECS,N,CONS,0.4%,3.2%,5.5%,0.3%,1.4%,2.0%,0.7%
+ECA,ROU,Romania,2013,HBS,N,CONS,1.0%,4.0%,4.8%,0.2%,28.6%,1.4%,1.3%
+ECA,ROU,Romania,2020,HBS,N,CONS,0.0%,0.2%,1.3%,0.0%,13.8%,1.2%,0.1%
+ECA,ROU,Romania,2016,HBS,N,CONS,0.0%,0.3%,2.9%,0.2%,21.6%,0.7%,0.2%
+ECA,ROU,Romania,2021,HBS,N,CONS,0.0%,0.1%,1.3%,0.0%,14.1%,1.3%,0.0%
+ECA,ROU,Romania,2019,HBS,N,CONS,0.0%,0.1%,1.4%,0.0%,15.2%,0.9%,0.0%
+ECA,ROU,Romania,2010,HBS,N,CONS,1.2%,4.7%,2.5%,0.4%,33.2%,1.0%,1.7%
+ECA,ROU,Romania,2018,HBS,N,CONS,0.0%,0.2%,1.8%,0.1%,18.0%,1.0%,0.1%
+ECA,RUS,Russian Federation,2019,HBS,N,CONS,0.1%,0.3%,0.3%,4.9%,7.9%,8.4%,4.7%
+ECA,RUS,Russian Federation,2015,HBS,N,CONS,0.1%,0.2%,0.3%,4.5%,13.8%,8.4%,3.5%
+ECA,RUS,Russian Federation,2010,HBS,N,CONS,0.2%,0.0%,1.3%,0.0%,10.5%,8.3%,0.4%
+ECA,RUS,Russian Federation,2020,HBS,N,CONS,0.0%,0.9%,0.8%,5.1%,7.7%,8.6%,5.0%
+SSA,RWA,Rwanda,2023,EICV7,N,CONS,38.6%,29.4%,5.1%,25.1%,21.3%,14.6%,41.4%
+SSA,RWA,Rwanda,2013,EICV-IV,N,CONS,65.2%,37.5%,4.3%,80.5%,15.0%,25.6%,68.3%
+SSA,RWA,Rwanda,2016,EICV-V,N,CONS,63.8%,36.9%,4.3%,64.0%,28.1%,24.5%,67.2%
+SSA,SDN,Sudan,2014,NBHS,N,CONS,10.1%,26.0%,22.7%,48.5%,92.9%,44.9%,48.4%
+SSA,SEN,Senegal,2021,EHCVM,N,CONS,17.9%,36.1%,32.8%,29.4%,29.7%,13.3%,33.3%
+SSA,SEN,Senegal,2011,ESPS-II,N,CONS,53.3%,41.2%,54.2%,47.0%,28.7%,18.2%,62.5%
+SSA,SEN,Senegal,2018,EHCVM,N,CONS,19.1%,38.3%,31.9%,26.6%,37.4%,15.2%,36.3%
+EAP,SLB,Solomon Islands,2012,HIES,N,CONS,40.3%,7.6%,13.5%,53.8%,66.0%,34.9%,52.2%
+SSA,SLE,Sierra Leone,2011,SLIHS,N,CONS,53.7%,42.4%,1.0%,87.7%,51.0%,30.3%,66.1%
+SSA,SLE,Sierra Leone,2018,SLIHS,N,CONS,41.5%,10.0%,18.7%,68.7%,84.4%,33.8%,57.8%
+LAC,SLV,El Salvador,2019,EHPM,N,INC,3.0%,24.8%,3.9%,2.1%,8.0%,3.1%,5.8%
+LAC,SLV,El Salvador,2021,EHPM,N,INC,5.1%,25.2%,4.2%,1.7%,8.1%,3.0%,7.7%
+LAC,SLV,El Salvador,2012,EHPM,N,INC,8.5%,31.4%,6.3%,6.6%,7.9%,6.1%,13.1%
+LAC,SLV,El Salvador,2010,EHPM,N,INC,11.4%,35.2%,7.5%,8.5%,8.9%,7.8%,16.8%
+LAC,SLV,El Salvador,2017,EHPM,N,INC,4.6%,27.1%,4.9%,3.2%,8.3%,4.0%,8.1%
+LAC,SLV,El Salvador,2022,EHPM,N,INC,5.2%,24.3%,3.0%,1.5%,11.0%,2.6%,7.2%
+LAC,SLV,El Salvador,2018,EHPM,N,INC,4.1%,24.7%,4.0%,2.6%,7.7%,3.8%,7.0%
+LAC,SLV,El Salvador,2014,EHPM,N,INC,7.0%,28.7%,5.5%,4.5%,8.9%,5.0%,10.8%
+LAC,SLV,El Salvador,2016,EHPM,N,INC,5.8%,27.2%,5.1%,3.8%,8.2%,4.4%,9.2%
+LAC,SLV,El Salvador,2011,EHPM,N,INC,10.1%,33.5%,6.6%,7.8%,8.7%,7.0%,15.1%
+LAC,SLV,El Salvador,2013,EHPM,N,INC,7.1%,30.0%,6.0%,4.8%,9.3%,4.8%,11.4%
+LAC,SLV,El Salvador,2023,EHPM,N,INC,4.6%,24.3%,2.3%,1.5%,9.5%,2.5%,6.2%
+LAC,SLV,El Salvador,2015,EHPM,N,INC,5.3%,28.7%,5.5%,4.2%,8.8%,4.8%,9.3%
+ECA,SRB,Serbia,2019,HBS,N,CONS,0.2%,1.7%,0.7%,0.1%,1.5%,0.1%,0.4%
+ECA,SRB,Serbia,2018,HBS,N,CONS,0.1%,3.2%,0.7%,0.1%,2.1%,0.2%,0.2%
+ECA,SRB,Serbia,2015,HBS,N,CONS,0.2%,3.8%,0.6%,0.1%,0.4%,0.3%,0.4%
+SSA,SSD,South Sudan,2016,HFS-W3,N,CONS,76.5%,39.3%,62.2%,,88.1%,13.9%,87.5%
+SSA,STP,São Tomé and Príncipe,2017,IOF,N,CONS,13.0%,10.8%,4.3%,31.3%,62.0%,88.3%,37.9%
+LAC,SUR,Suriname,2022,SSLC,N,CONS,2.2%,7.0%,0.9%,0.3%,5.6%,2.4%,3.0%
+ECA,SVK,Slovak Republic,2011,EU-SILC,N,INC,0.6%,0.2%,,0.0%,1.1%,0.3%,0.8%
+ECA,SVK,Slovak Republic,2019,EU-SILC,N,INC,0.2%,0.0%,,0.0%,1.0%,0.7%,0.2%
+ECA,SVK,Slovak Republic,2010,EU-SILC,N,INC,0.6%,0.1%,,0.0%,1.4%,0.3%,0.7%
+ECA,SVK,Slovak Republic,2009,EU-SILC,N,INC,0.6%,0.0%,,0.0%,,0.0%,0.6%
+ECA,SVK,Slovak Republic,2008,EU-SILC,N,INC,0.5%,0.1%,,0.0%,,0.0%,0.6%
+ECA,SVK,Slovak Republic,2018,EU-SILC,N,INC,0.5%,0.0%,,0.0%,1.8%,1.4%,0.5%
+ECA,SVK,Slovak Republic,2020,EU-SILC,N,INC,0.3%,0.0%,,0.0%,,0.0%,0.3%
+ECA,SVK,Slovak Republic,2016,EU-SILC,N,INC,1.5%,0.0%,,0.0%,1.5%,0.9%,1.5%
+ECA,SVK,Slovak Republic,2014,EU-SILC,N,INC,0.9%,0.0%,,0.0%,1.4%,0.8%,0.9%
+ECA,SVK,Slovak Republic,2013,EU-SILC,N,INC,0.4%,0.0%,,0.0%,1.3%,0.7%,0.4%
+ECA,SVK,Slovak Republic,2012,EU-SILC,N,INC,0.5%,0.1%,,0.0%,0.6%,0.3%,0.6%
+ECA,SVK,Slovak Republic,2017,EU-SILC,N,INC,0.6%,0.0%,,0.0%,1.6%,1.1%,0.6%
+ECA,SVK,Slovak Republic,2022,EU-SILC,N,INC,0.7%,0.0%,,0.0%,,0.0%,0.7%
+ECA,SVK,Slovak Republic,2021,EU-SILC,N,INC,0.3%,0.0%,,0.0%,,0.0%,0.3%
+ECA,SVK,Slovak Republic,2023,EU-SILC,N,INC,0.5%,0.0%,,0.0%,,0.0%,0.5%
+ECA,SVK,Slovak Republic,2015,EU-SILC,N,INC,0.8%,0.0%,,0.0%,1.4%,0.8%,0.8%
+ECA,SVN,Slovenia,2020,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.0%
+ECA,SVN,Slovenia,2019,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.1%,0.1%,0.0%
+ECA,SVN,Slovenia,2008,EU-SILC,N,INC,0.0%,0.2%,,0.0%,,0.0%,0.2%
+ECA,SVN,Slovenia,2009,EU-SILC,N,INC,0.0%,0.1%,,0.0%,,0.0%,0.2%
+ECA,SVN,Slovenia,2011,EU-SILC,N,INC,0.0%,0.1%,,0.0%,0.4%,0.5%,0.1%
+ECA,SVN,Slovenia,2017,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.2%,0.2%,0.0%
+ECA,SVN,Slovenia,2013,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.6%,0.7%,0.0%
+ECA,SVN,Slovenia,2015,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.3%,0.4%,0.0%
+ECA,SVN,Slovenia,2012,EU-SILC,N,INC,0.0%,0.1%,,0.0%,0.5%,0.6%,0.1%
+ECA,SVN,Slovenia,2023,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.0%
+ECA,SVN,Slovenia,2018,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.1%,0.1%,0.0%
+ECA,SVN,Slovenia,2021,EU-SILC,N,INC,0.0%,0.0%,,0.0%,,0.0%,0.0%
+ECA,SVN,Slovenia,2010,EU-SILC,N,INC,0.0%,0.1%,,0.0%,0.5%,0.6%,0.1%
+ECA,SVN,Slovenia,2016,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.2%,0.3%,0.0%
+ECA,SVN,Slovenia,2014,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.3%,0.5%,0.0%
+ECA,SVN,Slovenia,2022,EU-SILC,N,INC,0.0%,0.0%,,0.0%,0.1%,0.1%,0.0%
+ECA,SWE,Sweden,2013,EU-SILC,N,INC,0.7%,0.9%,,0.0%,0.0%,0.5%,1.4%
+ECA,SWE,Sweden,2014,EU-SILC,N,INC,0.5%,0.6%,,0.0%,0.0%,0.7%,1.1%
+ECA,SWE,Sweden,2016,EU-SILC,N,INC,0.4%,1.0%,,0.0%,0.0%,0.0%,1.4%
+ECA,SWE,Sweden,2011,EU-SILC,N,INC,0.7%,0.5%,,0.0%,0.0%,0.5%,1.1%
+ECA,SWE,Sweden,2012,EU-SILC,N,INC,0.5%,0.8%,,0.0%,0.0%,0.6%,1.2%
+ECA,SWE,Sweden,2020,EU-SILC,N,INC,0.5%,1.9%,,0.0%,,0.0%,2.2%
+ECA,SWE,Sweden,2008,EU-SILC,N,INC,0.7%,0.6%,,0.0%,0.0%,0.6%,1.1%
+ECA,SWE,Sweden,2015,EU-SILC,N,INC,0.6%,0.7%,,0.0%,0.0%,0.1%,1.3%
+ECA,SWE,Sweden,2019,EU-SILC,N,INC,0.4%,1.9%,,0.0%,0.0%,0.1%,2.3%
+ECA,SWE,Sweden,2022,EU-SILC,N,INC,1.3%,1.2%,,0.0%,,0.0%,2.4%
+ECA,SWE,Sweden,2021,EU-SILC,N,INC,0.6%,1.1%,,0.0%,,0.0%,1.5%
+ECA,SWE,Sweden,2010,EU-SILC,N,INC,0.6%,0.4%,,0.0%,0.0%,0.6%,1.1%
+ECA,SWE,Sweden,2018,EU-SILC,N,INC,0.9%,1.0%,,0.0%,0.0%,0.1%,1.7%
+ECA,SWE,Sweden,2017,EU-SILC,N,INC,0.3%,0.9%,,0.0%,0.0%,0.1%,1.0%
+ECA,SWE,Sweden,2023,EU-SILC,N,INC,0.8%,0.9%,,0.0%,,0.0%,1.6%
+ECA,SWE,Sweden,2009,EU-SILC,N,INC,0.5%,0.6%,,0.0%,0.0%,0.6%,1.1%
+SSA,SWZ,Eswatini,2016,HIES,N,CONS,44.5%,9.9%,0.3%,35.7%,46.5%,27.9%,47.7%
+SSA,SYC,Seychelles,2013,HBS,N,INC,1.6%,0.6%,,1.4%,,25.1%,2.4%
+SSA,SYC,Seychelles,2018,HBS,N,INC,0.7%,0.4%,0.0%,1.8%,1.2%,0.4%,1.0%
+SSA,TCD,Chad,2018,EHCVM,N,CONS,41.9%,62.9%,34.9%,90.0%,87.0%,34.8%,75.8%
+SSA,TCD,Chad,2011,ECOSIT-III,N,CONS,45.2%,67.8%,5.9%,97.3%,92.7%,56.0%,86.5%
+SSA,TGO,Togo,2021,EHCVM,N,CONS,34.7%,29.3%,12.4%,32.1%,85.6%,23.7%,44.6%
+SSA,TGO,Togo,2018,EHCVM,N,CONS,35.3%,32.1%,14.0%,47.4%,89.0%,25.3%,50.3%
+SSA,TGO,Togo,2015,QUIBB,N,CONS,61.7%,26.6%,16.0%,,60.4%,40.6%,70.8%
+EAP,THA,Thailand,2017,SES,N,CONS,0.1%,14.6%,0.6%,0.1%,0.2%,0.9%,0.2%
+EAP,THA,Thailand,2023,SES,N,CONS,0.0%,11.0%,0.6%,0.1%,0.2%,0.6%,0.1%
+EAP,THA,Thailand,2010,SES,N,CONS,0.7%,14.8%,1.0%,0.2%,0.5%,0.9%,1.0%
+EAP,THA,Thailand,2014,SES,N,CONS,0.2%,15.3%,0.7%,0.1%,0.2%,0.6%,0.4%
+EAP,THA,Thailand,2015,SES,N,CONS,0.1%,15.3%,0.6%,0.1%,0.1%,0.9%,0.3%
+EAP,THA,Thailand,2021,SES,N,CONS,0.0%,12.5%,0.5%,0.1%,0.2%,0.4%,0.1%
+EAP,THA,Thailand,2019,SES,N,CONS,0.1%,14.9%,0.5%,0.1%,0.2%,0.9%,0.3%
+EAP,THA,Thailand,2024,SES,N,CONS,0.0%,10.8%,0.4%,0.0%,0.1%,0.4%,0.1%
+EAP,THA,Thailand,2018,SES,N,CONS,0.1%,14.6%,0.6%,0.1%,0.2%,0.8%,0.3%
+EAP,THA,Thailand,2012,SES,N,CONS,0.4%,14.3%,0.7%,1.5%,0.3%,0.7%,0.6%
+EAP,THA,Thailand,2016,SES,N,CONS,0.1%,14.4%,0.6%,0.1%,0.4%,1.1%,0.3%
+EAP,THA,Thailand,2022,SES,N,CONS,0.0%,11.4%,0.5%,0.0%,0.2%,0.3%,0.1%
+EAP,THA,Thailand,2020,SES,N,CONS,0.1%,13.3%,0.5%,0.1%,0.2%,0.5%,0.2%
+EAP,THA,Thailand,2009,SES,N,CONS,0.8%,14.9%,1.0%,1.0%,,,2.0%
+EAP,THA,Thailand,2011,SES,N,CONS,0.3%,15.0%,0.9%,1.8%,0.4%,0.5%,0.5%
+ECA,TJK,Tajikistan,2015,HSITAFIEN,N,CONS,13.3%,0.3%,26.8%,2.0%,3.5%,39.4%,14.1%
+EAP,TLS,Timor-Leste,2014,TLSLS,N,CONS,44.0%,22.2%,18.4%,28.2%,39.6%,22.1%,51.8%
+EAP,TON,Tonga,2015,HIES,N,CONS,4.0%,0.7%,1.3%,3.1%,6.3%,0.1%,4.0%
+EAP,TON,Tonga,2009,HIES,N,CONS,3.6%,0.5%,6.4%,5.3%,11.2%,0.5%,3.7%
+EAP,TON,Tonga,2021,HIES,N,CONS,0.4%,0.1%,1.8%,0.0%,6.1%,0.1%,0.4%
+MNA,TUN,Tunisia,2015,NSHBCSL,N,CONS,0.7%,16.9%,2.1%,0.2%,6.5%,2.1%,1.8%
+MNA,TUN,Tunisia,2021,NSHBCSL,N,CONS,0.7%,6.5%,1.3%,0.2%,0.6%,1.6%,0.8%
+MNA,TUN,Tunisia,2010,NSHBCSL,N,CONS,3.1%,22.5%,3.0%,0.5%,11.3%,5.5%,5.4%
+ECA,TUR,Türkiye,2014,HICES,N,CONS,1.0%,3.5%,4.7%,0.0%,,,1.3%
+ECA,TUR,Türkiye,2016,HICES,N,CONS,0.9%,3.2%,5.6%,0.0%,7.3%,0.0%,1.3%
+ECA,TUR,Türkiye,2020,SILC-C,N,INC,1.1%,3.6%,0.0%,0.0%,3.7%,0.4%,1.2%
+ECA,TUR,Türkiye,2017,SILC-C,N,INC,1.1%,3.7%,0.0%,0.0%,5.1%,0.8%,1.2%
+ECA,TUR,Türkiye,2018,SILC-C,N,INC,1.0%,3.6%,0.0%,0.0%,4.5%,0.6%,1.1%
+ECA,TUR,Türkiye,2015,HICES,N,CONS,1.3%,4.4%,5.4%,0.0%,,,1.7%
+ECA,TUR,Türkiye,2011,HICES,N,CONS,2.0%,3.7%,3.2%,0.0%,,,2.3%
+ECA,TUR,Türkiye,2019,SILC-C,N,INC,1.3%,3.5%,0.0%,0.0%,4.1%,0.5%,1.4%
+ECA,TUR,Türkiye,2012,HICES,N,CONS,1.7%,3.9%,6.3%,0.0%,,,2.2%
+ECA,TUR,Türkiye,2021,SILC-C,N,INC,0.9%,3.3%,0.0%,0.0%,3.0%,0.3%,1.0%
+ECA,TUR,Türkiye,2023,SILC-C,N,INC,0.2%,3.1%,0.0%,0.0%,2.6%,0.2%,0.2%
+ECA,TUR,Türkiye,2013,HICES,N,CONS,1.5%,3.2%,4.2%,0.0%,2.9%,0.7%,1.8%
+ECA,TUR,Türkiye,2022,SILC-C,N,INC,0.5%,3.0%,0.0%,0.0%,2.8%,0.2%,0.6%
+EAP,TUV,Tuvalu,2010,HIES,N,CONS,9.0%,4.4%,6.1%,9.2%,11.5%,2.4%,9.6%
+EAP,TWN,"Taiwan, China",2017,FIDES-LIS,N,I,0.0%,0.8%,1.3%,0.0%,0.0%,,0.0%
+EAP,TWN,"Taiwan, China",2020,FIDES-LIS,N,I,0.1%,0.9%,1.4%,0.0%,0.0%,,0.1%
+EAP,TWN,"Taiwan, China",2013,FIDES-LIS,N,I,0.1%,1.1%,1.5%,0.0%,0.0%,,0.1%
+EAP,TWN,"Taiwan, China",2021,FIDES-LIS,N,I,0.0%,0.8%,1.2%,0.0%,0.0%,,0.0%
+EAP,TWN,"Taiwan, China",2018,FIDES-LIS,N,I,0.1%,0.8%,1.6%,0.0%,0.0%,,0.1%
+EAP,TWN,"Taiwan, China",2010,FIDES-LIS,N,I,0.2%,1.3%,1.6%,0.0%,0.0%,,0.2%
+EAP,TWN,"Taiwan, China",2019,FIDES-LIS,N,I,0.1%,0.8%,1.1%,0.0%,0.0%,,0.1%
+EAP,TWN,"Taiwan, China",2016,FIDES-LIS,N,I,0.1%,0.9%,1.2%,0.0%,0.0%,,0.1%
+SSA,TZA,Tanzania,2018,HBS,N,CONS,51.3%,13.2%,19.5%,44.3%,63.7%,29.2%,58.9%
+SSA,TZA,Tanzania,2011,HBS,N,CONS,51.5%,60.6%,26.5%,84.3%,40.8%,31.8%,68.2%
+SSA,UGA,Uganda,2016,UNHS,N,CONS,60.1%,34.8%,14.0%,61.2%,77.6%,22.9%,68.8%
+SSA,UGA,Uganda,2019,UNHS,N,CONS,59.8%,31.3%,11.8%,69.7%,71.1%,23.7%,67.4%
+SSA,UGA,Uganda,2012,UNHS,N,CONS,56.2%,47.7%,18.5%,91.1%,72.1%,26.0%,72.8%
+ECA,UKR,Ukraine,2019,HLCS,N,CONS,0.2%,1.4%,,0.0%,15.3%,0.0%,1.5%
+ECA,UKR,Ukraine,2020,HLCS,N,CONS,0.0%,1.6%,,0.0%,12.4%,0.0%,1.7%
+LAC,URY,Uruguay,2017,ECH,N,INC,0.1%,2.4%,0.8%,0.2%,2.5%,0.5%,0.2%
+LAC,URY,Uruguay,2015,ECH,N,INC,0.2%,2.7%,1.1%,0.2%,3.1%,0.5%,0.3%
+LAC,URY,Uruguay,2016,ECH,N,INC,0.1%,2.5%,1.0%,0.2%,2.7%,0.5%,0.2%
+LAC,URY,Uruguay,2012,ECH,N,INC,0.3%,3.1%,1.4%,0.4%,3.3%,0.8%,0.4%
+LAC,URY,Uruguay,2010,ECH,N,INC,0.3%,4.4%,1.9%,0.7%,4.1%,0.8%,0.5%
+LAC,URY,Uruguay,2011,ECH,N,INC,0.2%,3.5%,1.8%,0.8%,4.1%,1.1%,0.4%
+LAC,URY,Uruguay,2022,ECH,N,INC,0.2%,1.5%,0.3%,0.0%,1.8%,0.3%,0.2%
+LAC,URY,Uruguay,2023,ECH,N,INC,0.2%,1.5%,0.3%,0.0%,2.0%,0.9%,0.2%
+LAC,URY,Uruguay,2014,ECH,N,INC,0.2%,3.0%,1.2%,0.3%,3.3%,0.5%,0.3%
+LAC,URY,Uruguay,2013,ECH,N,INC,0.3%,3.0%,1.4%,0.3%,3.4%,0.5%,0.4%
+LAC,URY,Uruguay,2018,ECH,N,INC,0.1%,2.2%,0.7%,0.1%,2.2%,0.4%,0.1%
+LAC,URY,Uruguay,2024,ECH,N,INC,0.2%,1.5%,0.2%,0.0%,1.9%,0.5%,0.2%
+LAC,URY,Uruguay,2019,ECH,N,INC,0.1%,2.0%,0.7%,0.1%,2.4%,0.5%,0.1%
+LAC,URY,Uruguay,2021,ECH-S2,N,INC,0.0015433,0.0185263,0.0048204,0.0002871,0.0195398,0.0059386,0.0019032
+NAC,USA,United States,2011,CPS-ASEC-LIS,N,I,0.0108695,0.0027743,,0,0,,0.0135083
+NAC,USA,United States,2023,CPS-ASEC-LIS,N,I,0.0122597,0.0018182,,0,0,,0.0138477
+NAC,USA,United States,2013,CPS-ASEC-LIS,N,I,0.0107829,0.0030226,,0,0,,0.0136246
+NAC,USA,United States,2015,CPS-ASEC-LIS,N,I,0.0122302,0.0025651,,0,0,,0.0147354
+NAC,USA,United States,2012,CPS-ASEC-LIS,N,I,0.011011,0.0029832,,0,0,,0.0138227
+NAC,USA,United States,2016,CPS-ASEC-LIS,N,I,0.011602,0.0022216,,0,0,,0.0137496
+NAC,USA,United States,2020,CPS-ASEC-LIS,N,I,0.0035819,0.001758,,0,0,,0.005304
+NAC,USA,United States,2022,CPS-ASEC-LIS,N,I,0.0136307,0.0020751,,0,0,,0.0154813
+NAC,USA,United States,2021,CPS-ASEC-LIS,N,I,0.0032332,0.0025631,,0,0,,0.0057378
+NAC,USA,United States,2017,CPS-ASEC-LIS,N,I,0.0126503,0.002043,,0,0,,0.0145573
+NAC,USA,United States,2018,CPS-ASEC-LIS,N,I,0.0111457,0.0019445,,0,0,,0.0130396
+NAC,USA,United States,2010,CPS-ASEC-LIS,N,I,0.0113882,0.0032352,,0,0,,0.0144958
+NAC,USA,United States,2024,CPS-ASEC-LIS,N,I,0.0107536,0.0021393,,0,0,,0.0127597
+NAC,USA,United States,2019,CPS-ASEC-LIS,N,I,0.0100639,0.0019081,,0,0,,0.0118606
+NAC,USA,United States,2014,CPS-ASEC-LIS,N,I,0.0131133,0.0029401,,0,0,,0.0158871
+ECA,UZB,Uzbekistan,2025,HBS,N,INC,0.0230066,0,,0.0053366,0.0273368,0.06719821,0.0230066
+ECA,UZB,Uzbekistan,2024,HBS,N,INC,0.027184,0,0.0138385,0,0.0529353,0.05455821,0.027184
+ECA,UZB,Uzbekistan,2022,HBS,N,INC,0.0439294,0,,0.0012747,0.2178688,0.10693686,0.0439294
+ECA,UZB,Uzbekistan,2021,HBS,N,INC,0.0437362,0.0003386,,0.0010094,0.4958926,0.15135486,0.0440748
+ECA,UZB,Uzbekistan,2023,HBS,N,INC,0.0406628,0.0000673,,0.0012172,0.0383908,0.10615173,0.0407301
+EAP,VNM,Viet Nam,2018,VHLSS,N,CONS,0.0224357,0.0470187,0.0174344,0.0040388,0.1108118,0.04723683,0.0293638
+EAP,VNM,Viet Nam,2020,VHLSS,N,CONS,0.0130275,0.0387766,0.016538,0.0027499,0.0691395,0.02650778,0.0176018
+EAP,VNM,Viet Nam,2010,VHLSS,N,CONS,0.0521689,0.0700752,0.0363612,0.0186713,0.3081959,0.09971152,0.0730245
+EAP,VNM,Viet Nam,2022,VHLSS,N,CONS,0.0160336,0.0341691,0.0184141,0.0007973,0.041329,0.01968127,0.018967
+EAP,VNM,Viet Nam,2016,VHLSS,N,CONS,0.0250731,0.0527621,0.0174362,0.0080436,0.1724385,0.07354842,0.0351876
+EAP,VNM,Viet Nam,2012,VHLSS,N,CONS,0.0372191,0.0532707,0.0204301,0.0160264,0.2758043,0.08734904,0.0532891
+EAP,VNM,Viet Nam,2014,VHLSS,N,CONS,0.0341361,0.0585041,0.0210205,0.0089311,0.196291,0.07086487,0.0453663
+EAP,VUT,Vanuatu,2019,NSDP,N,CONS,0.194956,0.247733,0.1340428,0.2699417,0.4297009,0.11813611,0.2730828
+EAP,VUT,Vanuatu,2010,HIES,N,CONS,0.2571127,0.1358514,0.1464146,0.5479159,0.2136546,0.12670424,0.3338609
+EAP,WSM,Samoa,2013,HIES,N,CONS,0.0445856,0.0063237,0.1283967,0.0201574,0.0088305,0.00460822,0.0469107
+ECA,XKX,Kosovo,2017,SILC-C,N,INC,0.1521564,0.0079443,0,0,0.0201351,0,0.1521564
+ECA,XKX,Kosovo,2019,SILC-C,N,INC,0.1131482,0.0074866,0,0,0.0083625,0,0.1131482
+ECA,XKX,Kosovo,2020,SILC-C,N,INC,0.1678081,0.0270725,0,0,,0,0.1678081
+ECA,XKX,Kosovo,2009,HBS,N,CONS,0.1047951,0.0039221,0.4089543,0,,0,0.1047951
+ECA,XKX,Kosovo,2022,SILC-C,N,INC,0.0997881,0,0,0,0.0064414,0,0.0997881
+ECA,XKX,Kosovo,2021,SILC-C,N,INC,0.2498083,0.0002367,0,0,,0,0.2498083
+ECA,XKX,Kosovo,2010,HBS,N,CONS,0.1058884,0.0032408,,0.0106727,0.1586147,0.03894618,0.1085504
+ECA,XKX,Kosovo,2016,HBS,N,CONS,0.0202182,0.0005512,0.2157099,0.001113,,0,0.0205717
+ECA,XKX,Kosovo,2018,SILC-C,N,INC,0.2071017,0.0095633,0,0,0.0205813,0,0.2071017
+MNA,YEM,"Yemen, Rep.",2014,HBS,N,CONS,0.333005,0.1594169,0.4450046,0.338913,0.4120591,0.1401668,0.4450573
+SSA,ZAF,South Africa,2014,LCS,N,CONS,0.2790575,0.0232594,0.0215872,0.0411189,0.3494727,0.09432633,0.2879641
+SSA,ZMB,Zambia,2022,LCMS-VIII,N,CONS,0.7164997,0.097445,0.2339835,0.4513515,0.5350513,0.26849246,0.7273195
+SSA,ZMB,Zambia,2015,LCMS-VII,N,CONS,0.6789284,0.2357116,0.303689,0.6921385,0.5997659,0.34368798,0.7137262
+SSA,ZWE,Zimbabwe,2017,PICES,N,CONS,0.4465687,0.0492175,0.0660552,0.3706506,0.6763566,0.2240156,0.4834125
+SSA,ZWE,Zimbabwe,2019,PICES,N,CONS,0.4921989,0.0092701,0.0598423,0.3799479,0.4759774,0.19408465,0.507534
